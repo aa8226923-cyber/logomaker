@@ -24,7 +24,7 @@ header nav a{color:#fff;text-decoration:none}
 .section h2{text-align:center;font-size:32px;margin-bottom:8px}
 .section p.sub{text-align:center;color:#666;margin-bottom:30px}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.card{border:1px solid #eee;border-radius:16px;padding:28px 10px;text-align:center;background:#f9fbff}
+.card{border:1px solid #eee;border-radius:16px;padding:28px 10px;text-align:center;background:#f9fbff;cursor:pointer}
 .card b{font-size:20px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .step{border:1px solid #eee;border-radius:16px;padding:24px;text-align:center}
@@ -37,7 +37,8 @@ header nav a{color:#fff;text-decoration:none}
 .faq details{border:1px solid #eee;border-radius:12px;padding:16px;margin-bottom:10px}
 .cta{background:#0a1931;color:#fff;text-align:center;padding:50px 20px}
 footer{background:#0b1220;color:#ccc;padding:40px 20px;text-align:center;font-size:14px}
-footer a{color:#ccc;text-decoration:none}
+#successBox{display:none;background:#d4edda;border:2px solid #28a745;border-radius:16px;padding:24px;max-width:560px;margin:20px auto;color:#155724}
+#successBox a{background:#28a745;color:#fff;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:bold;display:inline-block;margin-top:12px}
 @media(max-width:700px){
 .hero h1{font-size:32px}
 .search{flex-direction:column;background:transparent;gap:10px}
@@ -48,31 +49,45 @@ header nav{display:none}
 </style>
 </head>
 <body>
-<header><b>LOGO<span>MAKER</span></b><nav><a href="#">Logos</a><a href="#">Name Ideas</a><a href="#">Pricing</a><a href="#">Login</a></nav></header>
+<header><b>LOGO<span>MAKER</span></b><nav><a href="#">Logos</a><a href="#">Pricing</a><a href="#">Login</a></nav></header>
 <div class="hero">
 <h1>#1 Rated<br><span>Logo Maker</span></h1>
 <p>Make your own logo in minutes. No design skills needed.</p>
+<div id="successBox">
+<h2>🎉 Payment Successful!</h2>
+<p>Thank you! Your Premium Logo is ready.</p>
+<a href="#" onclick="downloadLogo();return false;">⬇ Download My Logo - PNG</a>
+<p style="font-size:13px;margin-top:10px">Your logo has been unlocked.</p>
+</div>
 <div class="search"><input id="name" placeholder="Enter your business name"><button onclick="makeLogo()">Make a logo</button></div>
 <div class="stars">★★★★★ 4.7 - 2,155 reviews</div>
 <p id="result" style="margin-top:16px;font-weight:bold"></p>
+<div id="preview" style="display:none;margin:20px auto;max-width:400px;background:#fff;color:#111;border-radius:16px;padding:24px">
+<p style="color:#666;font-size:13px">YOUR LOGO PREVIEW</p>
+<h2 id="logoText" style="font-size:32px;margin:12px 0">YOUR NAME</h2>
+<p id="logoSub" style="color:#666">Premium Logo Pack</p>
+<br>
+<a href="https://buy.stripe.com/5kQ8wRcsedzq45O1vxafS03" style="background:#2f7bff;color:#fff;text-decoration:none;padding:14px 26px;border-radius:999px;font-weight:bold;display:inline-block">Unlock & Download - 19€</a>
+<p style="color:#666;font-size:12px;margin-top:10px">Secure payment via Stripe • Pay first, then download automatically</p>
+</div>
 </div>
 <div class="counter">Logos created using LOGOMAKER - 680,102,580</div>
 <div class="section"><h2>Logos created by our community</h2><p class="sub">Pick a style you love</p>
 <div class="grid">
-<div class="card"><b>⚡ VOLTIS</b><br>Energy</div>
-<div class="card"><b>✈️ Bun Voyage</b><br>Travel</div>
-<div class="card"><b>🐾 Furry Friends</b><br>Pets</div>
-<div class="card"><b>🌊 TIDE CATCH</b><br>Seafood</div>
-<div class="card"><b>▲ Apex Solutions</b><br>Tech</div>
-<div class="card"><b>🌿 LIVING AURA</b><br>Wellness</div>
-<div class="card"><b>💪 VIGOROUS</b><br>Fitness</div>
-<div class="card"><b>🍃 MINTED</b><br>Cafe</div>
+<div class="card" onclick="pick('VOLTIS')"><b>⚡ VOLTIS</b><br>Energy</div>
+<div class="card" onclick="pick('Bun Voyage')"><b>✈️ Bun Voyage</b><br>Travel</div>
+<div class="card" onclick="pick('Furry Friends')"><b>🐾 Furry Friends</b><br>Pets</div>
+<div class="card" onclick="pick('TIDE CATCH')"><b>🌊 TIDE CATCH</b><br>Seafood</div>
+<div class="card" onclick="pick('Apex Solutions')"><b>▲ Apex Solutions</b><br>Tech</div>
+<div class="card" onclick="pick('LIVING AURA')"><b>🌿 LIVING AURA</b><br>Wellness</div>
+<div class="card" onclick="pick('VIGOROUS')"><b>💪 VIGOROUS</b><br>Fitness</div>
+<div class="card" onclick="pick('MINTED')"><b>🍃 MINTED</b><br>Cafe</div>
 </div></div>
 <div class="section"><h2>Make a logo in 3 steps</h2><p class="sub">Fast, easy, free to start</p>
 <div class="steps">
 <div class="step"><span>Step 1</span><h3 style="margin:12px 0">Choose your favorite</h3><p>Enter your name and pick a template.</p></div>
-<div class="step"><span>Step 2</span><h3 style="margin:12px 0">Customize your logo</h3><p>Change colors, fonts and icons.</p></div>
-<div class="step"><span>Step 3</span><h3 style="margin:12px 0">Launch your business</h3><p>Download and use it everywhere.</p></div>
+<div class="step"><span>Step 2</span><h3 style="margin:12px 0">Pay securely</h3><p>Pay 19€ via Stripe. Safe & instant.</p></div>
+<div class="step"><span>Step 3</span><h3 style="margin:12px 0">Download automatically</h3><p>After payment, download your logo instantly.</p></div>
 </div></div>
 <div class="section"><h2>Why LOGOMAKER is the best</h2><p class="sub">Everything you need in one place</p>
 <div class="features">
@@ -81,27 +96,35 @@ header nav{display:none}
 <div class="feat"><h3>3. Full text styling</h3><p>Hundreds of premium fonts and combinations.</p></div>
 <div class="feat"><h3>4. Color palette</h3><p>Smart palettes with color psychology built in.</p></div>
 <div class="feat"><h3>5. Real previews</h3><p>See your logo on cards, shirts, website and more.</p></div>
-<div class="feat"><h3>6. Free to start</h3><p>Create and download free. Edit anytime.</p></div>
+<div class="feat"><h3>6. Pay first, then download</h3><p>Secure Stripe payment. No free download without payment.</p></div>
 </div></div>
-<div class="section"><h2>What our customers say</h2>
-<div class="reviews">
-<div class="rev">★★★★★<p style="margin:10px 0">“I made my logo in 10 minutes. Super easy!”</p><b>- Nick</b></div>
-<div class="rev">★★★★★<p style="margin:10px 0">“Professional result, without paying a designer.”</p><b>- Robert</b></div>
-<div class="rev">★★★★★<p style="margin:10px 0">“I love the previews on business cards.”</p><b>- Sarah</b></div>
-</div></div>
-<div class="section"><h2>FAQ</h2>
-<details><summary><b>What is the best free logo maker?</b></summary><p style="margin-top:10px">LOGOMAKER - free to create, easy to customize.</p></details>
-<details><summary><b>How can I design a logo?</b></summary><p style="margin-top:10px">Enter your name, pick a style, customize, download.</p></details>
-<details><summary><b>How much does it cost?</b></summary><p style="margin-top:10px">Free to create. Premium download available.</p></details>
-<details><summary><b>Does it have an AI logo generator?</b></summary><p style="margin-top:10px">Yes, AI ideas + full manual editing.</p></details>
-</div>
-<div class="cta"><h2>Start using our logo generator</h2><p style="margin:12px 0">Enter your business name and get your logo today.</p><button onclick="document.getElementById('name').focus();window.scrollTo({top:0,behavior:'smooth'})" style="background:#2f7bff;color:#fff;border:0;padding:14px 26px;border-radius:999px;font-weight:bold;cursor:pointer">Make my logo - Free</button></div>
-<footer>© 2026 LOGOMAKER - Logo Maker | Name Ideas | Pricing<br><br>AI Logo | Youtube Logo | Gaming Logo | Coffee Business | Cleaning Business</footer>
+<div class="cta"><h2>Start using our logo generator</h2><p style="margin:12px 0">Enter your business name and get your logo today.</p><a href="https://buy.stripe.com/5kQ8wRcsedzq45O1vxafS03" style="background:#2f7bff;color:#fff;text-decoration:none;padding:14px 26px;border-radius:999px;font-weight:bold;display:inline-block">Download Premium - 19€</a></div>
+<footer>© 2026 LOGOMAKER - Logo Maker | Secure Payment via Stripe</footer>
 <script>
 function makeLogo(){
 let n=document.getElementById('name').value.trim();
 if(!n){alert('Please enter your business name');return}
-document.getElementById('result').innerText='Great! Your logo ideas for "'+n+'" are ready - VOLTIS style, Bun Voyage style, Furry Friends style. Scroll down to pick one!';
+document.getElementById('logoText').innerText=n.toUpperCase();
+document.getElementById('preview').style.display='block';
+document.getElementById('result').innerText='Great! Your logo for "'+n+'" is ready. Click Unlock & Download to pay and get it.';
+document.getElementById('preview').scrollIntoView({behavior:'smooth'});
+localStorage.setItem('myLogoName',n);
+}
+function pick(name){
+document.getElementById('name').value=name;
+makeLogo();
+}
+function downloadLogo(){
+let n=localStorage.getItem('myLogoName')||'MY LOGO';
+let c=document.createElement('canvas');c.width=800;c.height=400;
+let ctx=c.getContext('2d');ctx.fillStyle='#0a1931';ctx.fillRect(0,0,800,400);
+ctx.fillStyle='#fff';ctx.font='bold 60px Arial';ctx.textAlign='center';ctx.fillText(n.toUpperCase(),400,190);
+ctx.font='28px Arial';ctx.fillStyle='#2f7bff';ctx.fillText('PREMIUM LOGO • LOGOMAKER',400,260);
+let a=document.createElement('a');a.download=n+'-logo.png';a.href=c.toDataURL('image/png');a.click();
+}
+if(window.location.search.includes('success')||window.location.search.includes('payment')){
+document.getElementById('successBox').style.display='block';
+document.getElementById('successBox').scrollIntoView({behavior:'smooth'});
 }
 </script>
 </body>
