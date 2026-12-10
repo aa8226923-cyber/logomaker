@@ -3,380 +3,1162 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LOGOMAKER — Créez votre logo en ligne | Ahmad Hilal Design</title>
-<meta name="description" content="Créez votre logo professionnel en quelques minutes : 6 styles premium, aperçu gratuit instantané, fichiers PNG haute résolution et SVG pour 19 € TTC. Par Ahmad Hilal Design, Boersch — Strasbourg.">
-<meta property="og:title" content="LOGOMAKER — Créez votre logo en ligne">
-<meta property="og:description" content="6 styles premium, aperçu gratuit, PNG haute résolution + SVG. 19 € TTC, paiement sécurisé Stripe.">
+<title>LOGOMAKER — Créez votre logo professionnel en ligne | Ahmad Hilal Design</title>
+<meta name="description" content="Créez un logo professionnel en quelques minutes : 12 styles créatifs, icônes par métier, couleurs personnalisables, aperçu gratuit avec maquettes. Fichiers PNG transparent, versions claire et foncée, SVG et fiche de marque pour 19 € TTC. Par Ahmad Hilal Design, Boersch — Strasbourg.">
+<meta property="og:title" content="LOGOMAKER — Créez votre logo professionnel en ligne">
+<meta property="og:description" content="12 styles créatifs, icônes par métier, maquettes en situation réelle. PNG + SVG + fiche de marque — 19 € TTC, paiement sécurisé Stripe.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://logo.ahmadhilal-design.fr/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1931'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Georgia' font-weight='bold' fill='%23c9a227' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,Arial,sans-serif}
-body{background:#fff;color:#111}
-header{background:#0a1931;color:#fff;padding:28px 18px 34px;text-align:center}
-.logo{font-size:28px;font-weight:900;text-align:left;max-width:1200px;margin:auto}
-.logo span{color:#c9a227}
-.logo small{display:block;font-size:12px;font-weight:400;color:#d0d7e6;letter-spacing:2px}
-h1{font-size:42px;margin:26px 0 8px}h1 span{color:#c9a227}
-header p.sub{color:#d0d7e6;max-width:640px;margin:auto}
-.inputbox{max-width:650px;margin:22px auto 6px;display:flex;flex-direction:column;gap:12px;text-align:left}
-.inputbox label{font-weight:700;color:#fff}
-.inputbox input{padding:16px;border-radius:14px;border:2px solid transparent;font-size:18px;width:100%}
-.inputbox input:focus{outline:3px solid #c9a227}
-.inputbox button{background:#c9a227;color:#0a1931;border:0;padding:16px;border-radius:14px;font-size:18px;font-weight:800;cursor:pointer}
-.inputbox button:hover{background:#e0bc3a}
-.err{display:none;background:#5a1414;color:#ffd7d7;border-radius:10px;padding:10px 14px;font-size:15px}
-.trust{color:#d0d7e6;font-size:14px;margin-top:12px}
-.success{display:none;background:#e7f7ec;border:3px solid #22a355;border-radius:18px;padding:22px;max-width:650px;margin:22px auto;text-align:center;color:#0b3d1e}
-.success button{background:#1a9e45;color:#fff;border:0;padding:14px 26px;border-radius:30px;font-size:18px;font-weight:700;margin:8px 4px 0;cursor:pointer}
-.bluebar{background:#0a1931;color:#c9a227;text-align:center;padding:14px;font-weight:700;border-top:2px solid #c9a227}
-.section{max-width:1200px;margin:auto;padding:34px 16px;text-align:center}
-.section h2{font-size:32px;margin-bottom:8px}
-.section p.lead{color:#444;max-width:700px;margin:0 auto 10px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
-.card{border:1px solid #e5e5e5;border-radius:18px;padding:22px;background:#fff;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
-.gen-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
-.gcard{border:3px solid #e8e8e8;border-radius:20px;overflow:hidden;padding-bottom:14px;text-align:center;background:#fff;display:flex;flex-direction:column;transition:border-color .15s}
-.gcard.selected{border-color:#c9a227;box-shadow:0 0 0 3px rgba(201,162,39,.35)}
-.gcard canvas{width:100%;height:auto;display:block;background:#fff}
-.gcard h3{margin:12px 0 4px;font-size:17px}
-.gcard .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:10px}
-.gcard button{padding:11px 13px;border-radius:10px;border:0;cursor:pointer;font-weight:700;font-size:13px}
-.dl{background:#111;color:#fff}.pay{background:#c9a227;color:#0a1931}.sel{background:#eef2ff;color:#1d4ed8}
-.sel[aria-pressed="true"]{background:#1d4ed8;color:#fff}
-.dark{background:#0a1931;color:#fff;padding:44px 18px;text-align:center}
-.dark button{background:#c9a227;color:#0a1931;border:0;padding:16px 30px;border-radius:30px;font-size:19px;font-weight:800;margin-top:16px;cursor:pointer}
-.price{font-size:22px;font-weight:800;color:#c9a227}
-footer{background:#06101f;color:#d0d7e6;text-align:center;padding:26px 16px;font-size:14px}
-footer a{color:#c9a227;margin:0 8px}
-.faq{text-align:left;max-width:760px;margin:16px auto}
-.faq details{border:1px solid #e5e5e5;border-radius:12px;padding:14px 16px;margin-bottom:10px}
-.faq summary{font-weight:700;cursor:pointer}
-.faq p{margin-top:8px;color:#333}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.gen-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.grid,.gen-grid{grid-template-columns:1fr}h1{font-size:32px}}
+:root{--navy:#0a1931;--navy2:#12294d;--ink:#060d1a;--gold:#c9a227;--gold2:#e8c85a;--paper:#f7f5ef;--mut:#5a6478;--line:#e6e2d6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--paper);color:#141a26;line-height:1.55}
+a{color:#8a6d14}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+/* ===== NAV ===== */
+nav{position:sticky;top:0;z-index:50;background:rgba(6,13,26,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,162,39,.35)}
+.navin{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;gap:14px;flex-wrap:wrap}
+.brand{color:#fff;font-weight:900;font-size:22px;letter-spacing:.5px;text-decoration:none}
+.brand span{color:var(--gold)}
+.brand small{display:block;font-size:10px;font-weight:600;color:#b9c4da;letter-spacing:2.5px}
+.navlinks{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.navlinks a{color:#e8edf7;text-decoration:none;font-weight:600;font-size:15px}
+.navlinks a:hover{color:var(--gold2)}
+.navcta{background:linear-gradient(120deg,var(--gold),var(--gold2),var(--gold));background-size:200% 100%;color:var(--navy)!important;padding:10px 18px;border-radius:999px;font-weight:800;transition:background-position .4s}
+.navcta:hover{background-position:100% 0}
+/* ===== HERO ===== */
+.hero{position:relative;background:radial-gradient(1000px 520px at 85% -10%,rgba(201,162,39,.20),transparent 60%),radial-gradient(800px 480px at 8% 110%,rgba(38,84,160,.35),transparent 60%),linear-gradient(160deg,#0d2148 0%,var(--navy) 45%,var(--ink) 100%);color:#fff;overflow:hidden}
+.hero .shapes{position:absolute;inset:0;pointer-events:none;opacity:.5}
+.hero .shapes i{position:absolute;border:1.5px solid rgba(201,162,39,.4);display:block}
+.hero .shapes i:nth-child(1){width:120px;height:120px;border-radius:50%;top:8%;left:4%}
+.hero .shapes i:nth-child(2){width:70px;height:70px;top:64%;left:12%;transform:rotate(24deg)}
+.hero .shapes i:nth-child(3){width:90px;height:90px;border-radius:18px;top:14%;right:6%;transform:rotate(-12deg)}
+.hero .shapes i:nth-child(4){width:46px;height:46px;border-radius:50%;bottom:12%;right:16%}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-14px) rotate(4deg)}}
+.hero .shapes i{animation:floaty 9s ease-in-out infinite}
+.hero .shapes i:nth-child(2){animation-duration:12s}.hero .shapes i:nth-child(3){animation-duration:10s}
+.heroin{position:relative;max-width:1240px;margin:auto;padding:64px 18px 70px;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.eyebrow{color:var(--gold2);font-weight:800;letter-spacing:3px;font-size:13px;text-transform:uppercase}
+h1{font-size:clamp(36px,5.4vw,62px);line-height:1.08;margin:14px 0 16px;font-weight:900}
+h1 em{font-style:normal;background:linear-gradient(100deg,var(--gold2),var(--gold) 55%,#f4e2a0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{color:#cfd9ec;font-size:18px;max-width:560px}
+.herobtns{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-block;border:0;cursor:pointer;text-decoration:none;font-weight:800;border-radius:999px;padding:15px 26px;font-size:16px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(120deg,var(--gold),var(--gold2),var(--gold));background-size:200% 100%;color:var(--navy);box-shadow:0 10px 28px rgba(201,162,39,.35)}
+.btn-gold:hover{background-position:100% 0}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.trustline{margin-top:20px;color:#aebbd6;font-size:14px}
+.trustline b{color:#fff}
+.showcase{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:24px;padding:18px;backdrop-filter:blur(6px)}
+.showcase canvas{width:100%;height:auto;display:block;border-radius:14px;background:#fff;transition:opacity .45s}
+.showcase .cap{display:flex;justify-content:space-between;align-items:center;margin-top:12px;color:#cfd9ec;font-size:14px;gap:10px;flex-wrap:wrap}
+.dots{display:flex;gap:7px}
+.dots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.3);display:block}
+.dots i.on{background:var(--gold)}
+/* ===== SECTIONS ===== */
+section{max-width:1240px;margin:auto;padding:64px 18px}
+.sec-head{text-align:center;max-width:760px;margin:0 auto 34px}
+.sec-head h2{font-size:clamp(28px,3.6vw,40px);font-weight:900}
+.sec-head h2 span{color:#a8821c}
+.sec-head p{color:var(--mut);margin-top:10px;font-size:17px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 24px;text-align:center;box-shadow:0 6px 22px rgba(10,25,49,.05);transition:transform .2s,box-shadow .2s}
+.step:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(10,25,49,.10)}
+.step .ic{width:64px;height:64px;margin:0 auto 14px;border-radius:18px;background:linear-gradient(140deg,var(--navy2),var(--navy));color:var(--gold2);display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:900}
+.step h3{font-size:20px;margin-bottom:8px}
+.step p{color:var(--mut)}
+/* ===== STUDIO ===== */
+.studio{background:linear-gradient(180deg,#0d2148,var(--navy) 30%,#0b1a33);border-radius:32px;padding:40px 30px;color:#fff;box-shadow:0 30px 70px rgba(6,13,26,.35)}
+.studio h2{font-size:clamp(26px,3.4vw,38px);font-weight:900;text-align:center}
+.studio h2 span{color:var(--gold2)}
+.studio .lead{text-align:center;color:#c3cfe4;max-width:720px;margin:12px auto 30px}
+.genbar{display:grid;grid-template-columns:1.2fr 1fr 1fr auto;gap:14px;align-items:end;max-width:1080px;margin:0 auto 8px}
+.genbar label{display:block;font-weight:700;margin-bottom:7px;color:#e8edf7}
+.genbar input,.genbar select{width:100%;padding:14px 15px;border-radius:13px;border:2px solid transparent;font-size:16px;background:#fff;color:#141a26}
+.genbar input:focus,.genbar select:focus{outline:3px solid var(--gold)}
+.err{display:none;background:#5a1414;color:#ffd7d7;border-radius:12px;padding:12px 16px;max-width:1080px;margin:14px auto 0;font-size:15px}
+.success{display:none;background:#e7f7ec;border:3px solid #22a355;border-radius:20px;padding:24px;max-width:900px;margin:24px auto 0;text-align:center;color:#0b3d1e}
+.success h3{font-size:24px;margin-bottom:6px}
+.dlrow{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:14px}
+.dlrow button{background:#1a9e45;color:#fff;border:0;padding:13px 20px;border-radius:999px;font-size:15px;font-weight:800;cursor:pointer;transition:transform .15s}
+.dlrow button:hover{transform:translateY(-2px)}
+.dlrow button.alt{background:var(--navy);color:#fff}
+.upsell{margin-top:18px;background:#fff8e6;border:1px solid #ecd9a0;border-radius:14px;padding:16px;color:#4a3a08}
+.upsell a{font-weight:800}
+.stylegrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
+.scard{background:#fff;border:3px solid transparent;border-radius:18px;overflow:hidden;cursor:pointer;text-align:center;padding-bottom:10px;transition:transform .18s,border-color .18s,box-shadow .18s;color:#141a26}
+.scard:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(0,0,0,.35)}
+.scard.selected{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,39,.45)}
+.scard canvas{width:100%;height:auto;display:block}
+.scard h3{font-size:15px;margin-top:9px;padding:0 8px}
+.scard .tag{font-size:12px;color:var(--mut)}
+.scard .chosen{display:none;color:#a8821c;font-weight:800;font-size:13px}
+.scard.selected .chosen{display:block}
+.workbench{display:grid;grid-template-columns:400px 1fr;gap:26px;margin-top:34px;align-items:start}
+.controls{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:22px}
+.controls h3{font-size:17px;margin:18px 0 10px;color:var(--gold2)}
+.controls h3:first-child{margin-top:0}
+.icongrid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.icongrid button{background:rgba(255,255,255,.08);border:2px solid transparent;border-radius:12px;padding:6px;cursor:pointer;transition:border-color .15s,background .15s}
+.icongrid button:hover{background:rgba(255,255,255,.16)}
+.icongrid button[aria-pressed="true"]{border-color:var(--gold);background:rgba(201,162,39,.18)}
+.icongrid canvas{width:100%;height:auto;display:block}
+.palettes{display:flex;flex-wrap:wrap;gap:9px}
+.palettes button{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);color:#fff;border:2px solid transparent;border-radius:999px;padding:7px 12px 7px 8px;cursor:pointer;font-weight:600;font-size:13px}
+.palettes button[aria-pressed="true"]{border-color:var(--gold)}
+.palettes .sw{display:flex}
+.palettes .sw i{width:16px;height:16px;border-radius:50%;display:block;border:1px solid rgba(255,255,255,.5);margin-left:-5px}
+.palettes .sw i:first-child{margin-left:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{background:rgba(255,255,255,.08);color:#fff;border:2px solid transparent;border-radius:999px;padding:9px 14px;cursor:pointer;font-weight:600;font-size:14px}
+.seg button[aria-pressed="true"]{border-color:var(--gold);background:rgba(201,162,39,.18)}
+.controls input[type="text"],.controls input[type="color"]{border-radius:11px;border:2px solid transparent;padding:11px 13px;font-size:15px}
+.controls input[type="text"]{width:100%;background:#fff;color:#141a26}
+.controls input[type="color"]{width:64px;height:44px;padding:4px;background:#fff;cursor:pointer}
+.colorrow{display:flex;gap:12px;align-items:center;margin-top:10px}
+.colorrow label{font-weight:600;font-size:14px}
+.previewbox{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:22px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tabs button{background:rgba(255,255,255,.08);color:#fff;border:2px solid transparent;border-radius:999px;padding:10px 16px;cursor:pointer;font-weight:700}
+.tabs button[aria-pressed="true"]{border-color:var(--gold);background:rgba(201,162,39,.2);color:var(--gold2)}
+.stage{background:repeating-conic-gradient(#e9e6dc 0% 25%,#f7f5ef 0% 50%) 0 0/22px 22px;border-radius:16px;padding:14px}
+.stage canvas{width:100%;height:auto;display:block;border-radius:8px}
+.payrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;align-items:center}
+.paynote{color:#c3cfe4;font-size:14px}
+/* ===== GALLERY / DELIVERABLES / PRICE ===== */
+.galgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gal{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.gal:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(10,25,49,.12)}
+.gal canvas{width:100%;height:auto;display:block}
+.gal p{padding:10px 14px;font-weight:700;font-size:14px}
+.gal p span{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.deliv{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.dcard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 22px;transition:transform .2s,box-shadow .2s}
+.dcard:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(10,25,49,.10)}
+.dcard .ic{font-size:30px;margin-bottom:10px}
+.dcard h3{font-size:19px;margin-bottom:8px}
+.dcard p{color:var(--mut)}
+.pricewrap{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+.pricecard{background:linear-gradient(160deg,var(--navy2),var(--ink));color:#fff;border-radius:26px;padding:36px 30px;text-align:center;box-shadow:0 24px 50px rgba(6,13,26,.3)}
+.pricecard .amount{font-size:56px;font-weight:900;color:var(--gold2)}
+.pricecard ul{list-style:none;text-align:left;max-width:360px;margin:18px auto}
+.pricecard li{padding:7px 0 7px 28px;position:relative;color:#dbe4f4}
+.pricecard li::before{content:"✓";position:absolute;left:4px;color:var(--gold2);font-weight:900}
+.why{background:#fff;border:1px solid var(--line);border-radius:26px;padding:36px 30px}
+.why h3{font-size:24px;margin-bottom:14px}
+.why li{margin:0 0 12px 20px;color:#333c4e}
+.faq{max-width:820px;margin:auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:11px}
+.faq summary{font-weight:800;cursor:pointer;font-size:16px}
+.faq p{margin-top:9px;color:#333c4e}
+.finalcta{background:linear-gradient(150deg,#0d2148,var(--ink));border-radius:28px;color:#fff;text-align:center;padding:52px 24px}
+.finalcta h2{font-size:clamp(26px,3.6vw,40px);font-weight:900}
+.finalcta p{color:#c3cfe4;margin:12px auto 24px;max-width:620px}
+footer{background:var(--ink);color:#b9c4da;text-align:center;padding:34px 18px;font-size:14px}
+footer a{color:var(--gold2);margin:0 7px;text-decoration:none}
+footer a:hover{text-decoration:underline}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:1020px){.heroin{grid-template-columns:1fr}.stylegrid{grid-template-columns:repeat(3,1fr)}.workbench{grid-template-columns:1fr}.genbar{grid-template-columns:1fr 1fr}.galgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.steps,.deliv,.pricewrap{grid-template-columns:1fr}.stylegrid{grid-template-columns:repeat(2,1fr)}.genbar{grid-template-columns:1fr}.galgrid{grid-template-columns:1fr}.studio{padding:28px 16px}section{padding:44px 14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<header>
-<div class="logo">LOGO<span>MAKER</span><small>PAR AHMAD HILAL DESIGN</small></div>
-<h1>Créez votre logo<br><span>en quelques minutes</span></h1>
-<p class="sub">Entrez le nom de votre entreprise, choisissez parmi 6 styles premium, et téléchargez votre logo en haute résolution. Aperçu gratuit et instantané.</p>
-
-<div class="success" id="successBox">
-<h2>🎉 Paiement confirmé, merci !</h2>
-<p>Votre logo premium est prêt. Téléchargez vos fichiers ci-dessous.</p>
-<button onclick="downloadFinal('png')">⬇ PNG haute résolution</button>
-<button onclick="downloadFinal('svg')">⬇ SVG vectoriel</button>
-<p style="margin-top:10px;font-size:14px">Un souci avec vos fichiers ? Écrivez-nous : <a href="mailto:contact@ahmadhilal-design.fr">contact@ahmadhilal-design.fr</a></p>
+<nav aria-label="Navigation principale">
+<div class="navin">
+<a class="brand" href="#top">LOGO<span>MAKER</span><small>PAR AHMAD HILAL DESIGN</small></a>
+<div class="navlinks">
+<a href="#studio">Créer mon logo</a>
+<a href="#exemples">Exemples</a>
+<a href="#fichiers">Fichiers inclus</a>
+<a href="#prix">Prix</a>
+<a href="#faq">FAQ</a>
+<a class="navcta" href="#studio">Commencer — gratuit</a>
 </div>
+</div>
+</nav>
 
-<form class="inputbox" id="genForm">
-<label for="name">Nom de votre entreprise</label>
-<input id="name" placeholder="Ex. : Café du Matin, S Car, Atelier Nova…" autocomplete="off" maxlength="40">
-<div class="err" id="errBox" role="alert"></div>
-<button type="submit">Créer mon logo</button>
-</form>
-<p class="trust">Aperçu gratuit • Paiement sécurisé Stripe • 19 € TTC, achat unique • Fichiers PNG + SVG</p>
+<header class="hero" id="top">
+<div class="shapes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="heroin">
+<div>
+<p class="eyebrow">Studio de logos en ligne</p>
+<h1>Un logo qui donne envie de <em>vous choisir</em></h1>
+<p class="sub">Choisissez votre métier, écrivez votre nom : notre studio génère 12 logos créatifs avec icônes adaptées à votre activité. Personnalisez couleurs et style, voyez votre logo en situation réelle, puis téléchargez vos fichiers professionnels.</p>
+<div class="herobtns">
+<a class="btn btn-gold" href="#studio">Créer mon logo gratuitement</a>
+<a class="btn btn-ghost" href="#exemples">Voir des exemples</a>
+</div>
+<p class="trustline"><b>Aperçu gratuit</b> avec maquettes • <b>19 € TTC</b> achat unique • Paiement sécurisé <b>Stripe</b> • Aucun abonnement</p>
+</div>
+<div class="showcase">
+<canvas id="showCanvas" width="880" height="660" role="img" aria-label="Exemple de logo généré par LOGOMAKER"></canvas>
+<div class="cap"><span id="showCap">Exemple généré par le studio</span><span class="dots" id="showDots" aria-hidden="true"></span></div>
+</div>
+</div>
 </header>
 
-<div class="bluebar">6 styles premium — aperçu gratuit, sans inscription</div>
-
 <main>
-<section class="section" id="results">
-<h2>Vos 6 styles premium</h2>
-<p class="lead">L'aperçu est gratuit (avec filigrane). Le téléchargement haute résolution sans filigrane, en PNG et SVG, est débloqué après le paiement unique de 19 € TTC.</p>
-<div id="grid" class="gen-grid"></div>
-</section>
-
-<section class="section">
-<h2>Comment ça marche</h2>
-<div class="grid" style="grid-template-columns:repeat(3,1fr)">
-<div class="card"><b>1. Créez</b><p>Entrez votre nom et découvrez 6 styles instantanément.</p></div>
-<div class="card"><b>2. Payez</b><p>Paiement unique de 19 € TTC via Stripe, 100 % sécurisé.</p></div>
-<div class="card"><b>3. Téléchargez</b><p>PNG haute résolution (2000 px) + SVG vectoriel, utilisables partout.</p></div>
+<section aria-labelledby="how-title">
+<div class="sec-head reveal">
+<h2 id="how-title">Comment ça <span>marche</span></h2>
+<p>Trois étapes, quelques minutes, et votre entreprise a un visage professionnel.</p>
+</div>
+<div class="steps">
+<div class="step reveal"><div class="ic" aria-hidden="true">1</div><h3>Décrivez votre activité</h3><p>Choisissez votre secteur et le nom de votre entreprise. Le studio propose des icônes et des styles pensés pour votre métier.</p></div>
+<div class="step reveal"><div class="ic" aria-hidden="true">2</div><h3>Personnalisez</h3><p>12 styles créatifs, icônes, palettes de couleurs, typographies et slogan. Voyez votre logo sur une carte de visite, une enseigne et un profil social.</p></div>
+<div class="step reveal"><div class="ic" aria-hidden="true">3</div><h3>Téléchargez</h3><p>Après le paiement unique de 19 € TTC, récupérez vos fichiers : PNG transparent, versions claire et foncée, SVG vectoriel et fiche de marque.</p></div>
 </div>
 </section>
 
-<section class="section">
-<h2>Ce que vous recevez</h2>
-<div class="grid" style="grid-template-columns:repeat(3,1fr)">
-<div class="card"><b>PNG haute résolution</b><p>2000 × 1500 px, fond transparent ou couleur selon le style.</p></div>
-<div class="card"><b>SVG vectoriel</b><p>Redimensionnable à l'infini, idéal pour l'impression et le web.</p></div>
-<div class="card"><b>Licence d'utilisation</b><p>Utilisation commerciale libre pour votre entreprise, sans limite de durée.</p></div>
+<section id="studio" aria-labelledby="studio-title" style="padding-top:10px">
+<div class="studio">
+<h2 id="studio-title">Le studio <span>LOGOMAKER</span></h2>
+<p class="lead">L'aperçu est gratuit (avec filigrane). Personnalisez librement : le téléchargement sans filigrane est débloqué après le paiement unique de 19 € TTC.</p>
+
+<form class="genbar" id="genForm">
+<div>
+<label for="name">Nom de votre entreprise</label>
+<input id="name" placeholder="Ex. : Café du Matin, S Car, Atelier Nova…" autocomplete="off" maxlength="40">
+</div>
+<div>
+<label for="trade">Votre secteur</label>
+<select id="trade"></select>
+</div>
+<div>
+<label for="slogan">Slogan (optionnel)</label>
+<input id="slogan" placeholder="Ex. : Saveurs maison depuis 2020" autocomplete="off" maxlength="48">
+</div>
+<button class="btn btn-gold" type="submit">Créer mes logos</button>
+</form>
+<div class="err" id="errBox" role="alert"></div>
+
+<div class="success" id="successBox">
+<h3>🎉 Paiement confirmé, merci !</h3>
+<p>Votre logo premium est prêt. Téléchargez tous vos fichiers ci-dessous — vous pouvez encore ajuster le design, les fichiers suivront vos réglages.</p>
+<div class="dlrow">
+<button type="button" data-dl="png">⬇ PNG 2000 × 1500</button>
+<button type="button" data-dl="transparent">⬇ PNG transparent</button>
+<button type="button" data-dl="dark">⬇ Version foncée</button>
+<button type="button" data-dl="light">⬇ Version claire</button>
+<button type="button" data-dl="svg">⬇ SVG vectoriel</button>
+<button type="button" class="alt" data-dl="brand">⬇ Fiche de marque</button>
+</div>
+<div class="upsell">
+<p><strong>Envie d'une identité complète ?</strong> Ahmad Hilal Design crée votre identité visuelle sur mesure : logo unique, cartes, flyers et réseaux sociaux. <a href="https://www.ahmadhilal-design.fr/">Découvrir le studio</a></p>
+<p style="margin-top:8px">Vous cherchez un emploi ? Créez un CV professionnel assorti avec <a href="https://cv.ahmadhilal-design.fr/">AVENIR CV</a>.</p>
+</div>
+<p style="margin-top:12px;font-size:14px">Un souci avec vos fichiers ? Écrivez-nous : <a href="mailto:contact@ahmadhilal-design.fr">contact@ahmadhilal-design.fr</a></p>
+</div>
+
+<div id="styleGrid" class="stylegrid" role="listbox" aria-label="Choisissez un style de logo"></div>
+
+<div class="workbench">
+<div class="controls" aria-label="Personnalisation du logo">
+<h3>Icône</h3>
+<div class="icongrid" id="iconGrid"></div>
+<h3>Palette de couleurs</h3>
+<div class="palettes" id="paletteRow"></div>
+<div class="colorrow">
+<label for="customColor">Couleur principale personnalisée</label>
+<input type="color" id="customColor" value="#c9a227">
+</div>
+<h3>Typographie</h3>
+<div class="seg" id="fontRow"></div>
+<h3>Disposition</h3>
+<div class="seg" id="layoutRow"></div>
+<h3>Fond</h3>
+<div class="seg" id="bgRow"></div>
+<h3>Slogan affiché</h3>
+<input type="text" id="sloganEdit" maxlength="48" placeholder="Votre slogan (optionnel)">
+</div>
+
+<div class="previewbox">
+<div class="tabs" role="group" aria-label="Aperçus en situation">
+<button type="button" data-tab="logo" aria-pressed="true">Logo</button>
+<button type="button" data-tab="card" aria-pressed="false">Carte de visite</button>
+<button type="button" data-tab="sign" aria-pressed="false">Enseigne</button>
+<button type="button" data-tab="social" aria-pressed="false">Profil social</button>
+</div>
+<div class="stage"><canvas id="stageCanvas" width="1200" height="900" role="img" aria-label="Aperçu de votre logo personnalisé"></canvas></div>
+<div class="payrow">
+<button class="btn btn-gold" id="payBtn" type="button">Débloquer mes fichiers — 19 €</button>
+<button class="btn btn-ghost" id="previewBtn" type="button">Aperçu gratuit (PNG)</button>
+</div>
+<p class="paynote" id="payNote">Aperçu gratuit avec filigrane avant paiement. Après paiement : PNG transparent, versions claire et foncée, SVG vectoriel et fiche de marque, sans filigrane.</p>
+</div>
+</div>
 </div>
 </section>
 
-<section class="section">
-<h2>Questions fréquentes</h2>
+<section id="exemples" aria-labelledby="gal-title">
+<div class="sec-head reveal">
+<h2 id="gal-title">Des logos pour <span>chaque métier</span></h2>
+<p>Exemples générés par le studio LOGOMAKER — le vôtre sera créé à partir de votre nom et de votre secteur.</p>
+</div>
+<div class="galgrid" id="galGrid"></div>
+</section>
+
+<section id="fichiers" aria-labelledby="deliv-title">
+<div class="sec-head reveal">
+<h2 id="deliv-title">Ce que vous <span>recevez</span></h2>
+<p>Un pack complet, prêt pour le web, l'impression et les réseaux sociaux.</p>
+</div>
+<div class="deliv">
+<div class="dcard reveal"><div class="ic" aria-hidden="true">🖼️</div><h3>PNG haute résolution</h3><p>2000 × 1500 px avec le fond de votre choix, net et prêt à l'emploi partout.</p></div>
+<div class="dcard reveal"><div class="ic" aria-hidden="true">✨</div><h3>PNG fond transparent</h3><p>Posez votre logo sur n'importe quel support : site, facture, réseaux sociaux, emballage.</p></div>
+<div class="dcard reveal"><div class="ic" aria-hidden="true">🌗</div><h3>Versions claire et foncée</h3><p>Une version pour fonds clairs et une pour fonds foncés, pour rester lisible en toutes circonstances.</p></div>
+<div class="dcard reveal"><div class="ic" aria-hidden="true">📐</div><h3>SVG vectoriel</h3><p>Redimensionnable à l'infini sans perte de qualité : idéal pour l'impression grand format et le web.</p></div>
+<div class="dcard reveal"><div class="ic" aria-hidden="true">🎨</div><h3>Fiche de marque offerte</h3><p>Votre logo accompagné de ses couleurs (codes hexadécimaux) et de sa typographie, pour garder une image cohérente.</p></div>
+<div class="dcard reveal"><div class="ic" aria-hidden="true">⚖️</div><h3>Licence commerciale</h3><p>Utilisation libre pour votre entreprise, sans limite de durée ni de support, dès l'achat.</p></div>
+</div>
+</section>
+
+<section id="prix" aria-labelledby="price-title">
+<div class="sec-head reveal">
+<h2 id="price-title">Un prix simple, <span>sans abonnement</span></h2>
+</div>
+<div class="pricewrap">
+<div class="pricecard reveal">
+<p style="color:#c3cfe4;font-weight:700;letter-spacing:2px">PACK LOGO PREMIUM</p>
+<p class="amount">19 €</p>
+<p style="color:#c3cfe4">TTC — achat unique</p>
+<ul>
+<li>12 styles créatifs + icônes par métier</li>
+<li>PNG 2000 × 1500 + fond transparent</li>
+<li>Versions claire et foncée</li>
+<li>SVG vectoriel</li>
+<li>Fiche de marque (couleurs + typographie)</li>
+<li>Licence d'utilisation commerciale</li>
+</ul>
+<a class="btn btn-gold" href="#studio">Créer mon logo</a>
+<p style="margin-top:14px;color:#aebbd6;font-size:14px">Paiement sécurisé via Stripe. Aucun frais caché.</p>
+</div>
+<div class="why reveal">
+<h3>Pourquoi LOGOMAKER ?</h3>
+<ul>
+<li><strong>Instantané :</strong> votre logo est prêt en quelques minutes, sans attendre un devis.</li>
+<li><strong>Adapté à votre métier :</strong> des icônes et des styles pensés pour votre secteur d'activité.</li>
+<li><strong>Vu en situation réelle :</strong> carte de visite, enseigne et profil social avant de décider.</li>
+<li><strong>Par un studio de design :</strong> LOGOMAKER est créé par Ahmad Hilal Design, designer depuis 2008. Et si vous voulez aller plus loin, le studio réalise votre identité complète sur mesure.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+<div class="sec-head reveal"><h2 id="faq-title">Questions <span>fréquentes</span></h2></div>
 <div class="faq">
-<details><summary>Puis-je voir mon logo avant de payer ?</summary><p>Oui. L'aperçu des 6 styles est gratuit et instantané. Le filigrane disparaît sur les fichiers téléchargés après paiement.</p></details>
-<details><summary>Le paiement est-il unique ou un abonnement ?</summary><p>C'est un achat unique de 19 € TTC. Aucun abonnement, aucun frais caché.</p></details>
-<details><summary>Quels fichiers vais-je recevoir ?</summary><p>Un PNG haute résolution (2000 × 1500 px) et un SVG vectoriel du style choisi, avec licence d'utilisation commerciale pour votre entreprise.</p></details>
-<details><summary>Et si je veux un logo sur mesure ?</summary><p>LOGOMAKER est l'option rapide et économique. Pour une identité visuelle complète et unique, Ahmad Hilal Design crée votre logo sur mesure : <a href="https://www.ahmadhilal-design.fr/nos-formules">voir les formules</a>.</p></details>
-<details><summary>Comment obtenir de l'aide ?</summary><p>Écrivez à <a href="mailto:contact@ahmadhilal-design.fr">contact@ahmadhilal-design.fr</a> ou via le bouton WhatsApp de notre site principal.</p></details>
+<details><summary>Puis-je voir mon logo avant de payer ?</summary><p>Oui. L'aperçu des 12 styles, la personnalisation et les maquettes (carte de visite, enseigne, profil social) sont gratuits. Le filigrane disparaît sur les fichiers téléchargés après paiement.</p></details>
+<details><summary>Le paiement est-il unique ou un abonnement ?</summary><p>C'est un achat unique de 19 € TTC. Aucun abonnement, aucun frais caché, et vos fichiers vous appartiennent.</p></details>
+<details><summary>Quels fichiers vais-je recevoir ?</summary><p>Un PNG haute résolution (2000 × 1500 px), un PNG à fond transparent, une version foncée et une version claire, un SVG vectoriel redimensionnable à l'infini, ainsi qu'une fiche de marque avec vos couleurs et votre typographie. Le tout avec licence d'utilisation commerciale pour votre entreprise.</p></details>
+<details><summary>Puis-je modifier mon logo après l'achat ?</summary><p>Oui : après paiement, votre design reste modifiable dans le studio (icône, couleurs, typographie, slogan) et vous pouvez retélécharger vos fichiers à jour depuis le même navigateur.</p></details>
+<details><summary>Et si je veux un logo vraiment unique, fait sur mesure ?</summary><p>LOGOMAKER est l'option rapide et économique. Pour une identité visuelle entièrement originale, Ahmad Hilal Design crée votre logo sur mesure : <a href="https://www.ahmadhilal-design.fr/nos-formules">voir les formules du studio</a>.</p></details>
+<details><summary>Comment obtenir de l'aide ?</summary><p>Écrivez à <a href="mailto:contact@ahmadhilal-design.fr">contact@ahmadhilal-design.fr</a> ou via le bouton WhatsApp de notre site principal. En cas de fichier défectueux, nous régénérons ou remboursons.</p></details>
 </div>
 </section>
 
-<section class="dark">
-<h2>Votre logo vous attend</h2>
-<p class="price">19 € TTC — achat unique</p>
-<button onclick="document.getElementById('name').focus();window.scrollTo({top:0,behavior:'smooth'})">Créer mon logo</button>
+<section aria-labelledby="cta-title" style="padding-top:6px">
+<div class="finalcta reveal">
+<h2 id="cta-title">Votre entreprise mérite un beau visage</h2>
+<p>Créez votre logo maintenant, voyez-le en situation réelle, et repartez avec des fichiers professionnels pour 19 € TTC.</p>
+<a class="btn btn-gold" href="#studio">Créer mon logo gratuitement</a>
+</div>
 </section>
 </main>
 
 <footer>
 <p>© 2026 LOGOMAKER — Ahmad Hilal Design, 67530 Boersch, France</p>
-<p style="margin-top:8px"><a href="mentions-legales.html">Mentions légales</a>•<a href="cgv.html">Conditions de vente</a>•<a href="confidentialite.html">Confidentialité</a>•<a href="https://www.ahmadhilal-design.fr/">Site principal</a></p>
-<p style="margin-top:8px">Paiement sécurisé via Stripe</p>
+<p style="margin-top:9px"><a href="mentions-legales.html">Mentions légales</a>•<a href="cgv.html">Conditions de vente</a>•<a href="confidentialite.html">Confidentialité</a>•<a href="https://www.ahmadhilal-design.fr/">Ahmad Hilal Design</a>•<a href="https://cv.ahmadhilal-design.fr/">AVENIR CV</a></p>
+<p style="margin-top:9px">Paiement sécurisé via Stripe</p>
 </footer>
 
 <script>
-/* ===== CONFIGURATION — à remplir par Ahmad =====
-   Collez ici votre lien de paiement Stripe (Payment Link) pour le produit "Logo premium — 19 €".
-   Dans Stripe : Produits → Créer un produit (19 €) → Créer un lien de paiement →
-   Page de confirmation : rediriger vers https://logo.ahmadhilal-design.fr/?paid=1
-   Tant que ce lien est vide, le bouton de paiement affiche un message d'attente au lieu d'un faux succès. */
+/* ===== CONFIGURATION — lien de paiement Stripe (produit "Logo premium — 19 €").
+   Page de confirmation Stripe : rediriger vers https://logo.ahmadhilal-design.fr/?paid=1
+   Le déblocage reste côté navigateur (?paid=1 + restauration locale), comme en v2. */
 const STRIPE_PAYMENT_LINK = "https://buy.stripe.com/5kQ8wRcsedzq45O1vxafS03";
 
-const STYLES = [
- {id:0, label:"1. Luxury Minimal"},
- {id:1, label:"2. Vintage Badge"},
- {id:2, label:"3. Tech Hexagone"},
- {id:3, label:"4. Calligraphie"},
- {id:4, label:"5. Blason Sport"},
- {id:5, label:"6. Chrome"}
+/* ================= DONNÉES ================= */
+const PALETTES = [
+ {id:'marine', name:'Marine & Or', primary:'#c9a227', secondary:'#0a1931', bg:'#0a1931', text:'#ffffff', soft:'#f7f3e6', darkText:'#0a1931'},
+ {id:'noir', name:'Noir & Blanc', primary:'#111111', secondary:'#555555', bg:'#111111', text:'#ffffff', soft:'#ffffff', darkText:'#111111'},
+ {id:'bordeaux', name:'Bordeaux', primary:'#7a1f2b', secondary:'#c9a227', bg:'#3d0f16', text:'#fdf3e7', soft:'#fdf6ee', darkText:'#4a1420'},
+ {id:'foret', name:'Vert Forêt', primary:'#1e6b3a', secondary:'#8fae5d', bg:'#10281a', text:'#f2f7ee', soft:'#f4f8ef', darkText:'#173d24'},
+ {id:'tech', name:'Bleu Tech', primary:'#0077cc', secondary:'#00c2ff', bg:'#06182e', text:'#eaf6ff', soft:'#eef7ff', darkText:'#0a2a4a'},
+ {id:'corail', name:'Corail', primary:'#ff6b4a', secondary:'#ffb347', bg:'#33140d', text:'#fff3ec', soft:'#fff5ef', darkText:'#57200f'},
+ {id:'violet', name:'Violet', primary:'#7b3fe4', secondary:'#c86bff', bg:'#1d0f38', text:'#f4efff', soft:'#f6f1ff', darkText:'#2c1660'},
+ {id:'graphite', name:'Gris Graphite', primary:'#5a6478', secondary:'#9aa5b8', bg:'#232833', text:'#f2f4f8', soft:'#f3f5f8', darkText:'#232833'}
 ];
-let currentName = "";
-let selectedStyle = 0;
-let paid = false;
 
-function fitFont(ctx, text, maxWidth, baseSize, fontFamily, weight){
+const FONTS = [
+ {id:'sans', name:'Sans moderne', family:"'Segoe UI', Arial, Helvetica, sans-serif", weight:'800'},
+ {id:'serif', name:'Serif élégant', family:"Georgia, 'Times New Roman', serif", weight:'700'},
+ {id:'display', name:'Display gras', family:"'Arial Black', Arial, sans-serif", weight:'900'},
+ {id:'script', name:'Script', family:"'Brush Script MT','Segoe Script',cursive", weight:'400'}
+];
+
+/* Icônes : dessin canvas (boîte 100×100 centrée en x,y, taille=size) + chemin SVG équivalent (viewBox 0 0 100 100, trait) */
+function iconCtx(ctx, x, y, size, color, lw){
+  ctx.save(); ctx.translate(x - size/2, y - size/2); ctx.scale(size/100, size/100);
+  ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = lw || 7;
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  return function(){ ctx.restore(); };
+}
+const ICONS = {
+ cutlery:{label:'Couverts', svg:'<path d="M32 12v26M24 12v14a8 8 0 0 0 16 0V12M32 38v50M66 12c8 10 8 24 0 30v46M66 42v46" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(32,12);c.lineTo(32,88);c.moveTo(24,12);c.lineTo(24,26);c.arc(32,26,8,Math.PI,0,true);c.lineTo(40,12);c.moveTo(66,12);c.quadraticCurveTo(76,26,66,42);c.lineTo(66,88);c.stroke();e();}},
+ coffee:{label:'Café', svg:'<path d="M22 38h48v22a16 16 0 0 1-16 16H38a16 16 0 0 1-16-16zM70 44h6a10 10 0 0 1 0 20h-8M36 26c0-6 6-6 6-12M52 26c0-6 6-6 6-12" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(22,38);c.lineTo(70,38);c.lineTo(70,60);c.arc(54,60,16,0,Math.PI);c.lineTo(22,60);c.closePath();c.moveTo(70,44);c.lineTo(76,44);c.arc(76,54,10,-Math.PI/2,Math.PI/2);c.lineTo(68,64);c.moveTo(36,26);c.quadraticCurveTo(30,20,36,14);c.moveTo(52,26);c.quadraticCurveTo(46,20,52,14);c.stroke();e();}},
+ scissors:{label:'Ciseaux', svg:'<circle cx="28" cy="72" r="11" fill="none"/><circle cx="72" cy="72" r="11" fill="none"/><path d="M36 64L74 16M64 64L26 16" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.arc(28,72,11,0,7);c.moveTo(83,72);c.arc(72,72,11,0,7);c.moveTo(36,64);c.lineTo(74,16);c.moveTo(64,64);c.lineTo(26,16);c.stroke();e();}},
+ house:{label:'Maison', svg:'<path d="M16 48L50 16l34 32M26 42v42h48V42M42 84V62h16v22" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(16,48);c.lineTo(50,16);c.lineTo(84,48);c.moveTo(26,42);c.lineTo(26,84);c.lineTo(74,84);c.lineTo(74,42);c.moveTo(42,84);c.lineTo(42,62);c.lineTo(58,62);c.lineTo(58,84);c.stroke();e();}},
+ key:{label:'Clé', svg:'<circle cx="34" cy="34" r="18" fill="none"/><path d="M47 47L84 84M70 70l12-4M60 60l10-3" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.arc(34,34,18,0,7);c.moveTo(47,47);c.lineTo(84,84);c.moveTo(70,70);c.lineTo(82,66);c.moveTo(60,60);c.lineTo(70,57);c.stroke();e();}},
+ gear:{label:'Engrenage', svg:'<circle cx="50" cy="50" r="15" fill="none"/><path d="M50 12v14M50 74v14M12 50h14M74 50h14M23 23l10 10M67 67l10 10M77 23L67 33M33 67L23 77" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.arc(50,50,15,0,7);for(let i=0;i<8;i++){const a=i*Math.PI/4;c.moveTo(50+Math.cos(a)*26,50+Math.sin(a)*26);c.lineTo(50+Math.cos(a)*40,50+Math.sin(a)*40);}c.stroke();e();}},
+ chip:{label:'Puce', svg:'<rect x="30" y="30" width="40" height="40" rx="6" fill="none"/><path d="M42 30V14M58 30V14M42 86V70M58 86V70M30 42H14M30 58H14M86 42H70M86 58H70" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.roundRect(30,30,40,40,6);c.moveTo(42,30);c.lineTo(42,14);c.moveTo(58,30);c.lineTo(58,14);c.moveTo(42,86);c.lineTo(42,70);c.moveTo(58,86);c.lineTo(58,70);c.moveTo(30,42);c.lineTo(14,42);c.moveTo(30,58);c.lineTo(14,58);c.moveTo(86,42);c.lineTo(70,42);c.moveTo(86,58);c.lineTo(70,58);c.stroke();e();}},
+ dumbbell:{label:'Haltère', svg:'<path d="M14 38v24M28 30v40M72 30v40M86 38v24M28 50h44" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col,9);c.beginPath();c.moveTo(14,38);c.lineTo(14,62);c.moveTo(28,30);c.lineTo(28,70);c.moveTo(72,30);c.lineTo(72,70);c.moveTo(86,38);c.lineTo(86,62);c.moveTo(28,50);c.lineTo(72,50);c.stroke();e();}},
+ ball:{label:'Ballon', svg:'<circle cx="50" cy="50" r="38" fill="none"/><path d="M50 34l14 10-5 16H41l-5-16zM50 12v22M84 36L64 44M72 78L59 60M28 78l13-18M16 36l20 8" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col,6);c.beginPath();c.arc(50,50,38,0,7);c.moveTo(50,34);c.lineTo(64,44);c.lineTo(59,60);c.lineTo(41,60);c.lineTo(36,44);c.closePath();c.moveTo(50,12);c.lineTo(50,34);c.moveTo(84,36);c.lineTo(64,44);c.moveTo(72,78);c.lineTo(59,60);c.moveTo(28,78);c.lineTo(41,60);c.moveTo(16,36);c.lineTo(36,44);c.stroke();e();}},
+ car:{label:'Voiture', svg:'<path d="M14 62l8-24a8 8 0 0 1 8-6h40a8 8 0 0 1 8 6l8 24M12 62h76v14h-8M12 76h8" fill="none"/><circle cx="30" cy="76" r="7" fill="none"/><circle cx="70" cy="76" r="7" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(14,62);c.lineTo(22,38);c.quadraticCurveTo(24,32,30,32);c.lineTo(70,32);c.quadraticCurveTo(76,32,78,38);c.lineTo(86,62);c.moveTo(12,62);c.lineTo(88,62);c.lineTo(88,76);c.lineTo(80,76);c.moveTo(12,76);c.lineTo(20,76);c.moveTo(37,76);c.arc(30,76,7,0,7);c.moveTo(77,76);c.arc(70,76,7,0,7);c.stroke();e();}},
+ wrench:{label:'Outil', svg:'<path d="M62 14a20 20 0 1 0 24 24L58 66a8 8 0 0 1-11-11L62 40" fill="none"/><path d="M62 14l8 12 12 8" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.arc(58,42,26,0.6,5.4);c.lineTo(47,55);c.quadraticCurveTo(40,62,47,69);c.quadraticCurveTo(54,76,61,69);c.lineTo(76,54);c.moveTo(62,14);c.lineTo(70,26);c.lineTo(82,34);c.stroke();e();}},
+ cross:{label:'Santé', svg:'<path d="M40 14h20v26h26v20H60v26H40V60H14V40h26z" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(40,14);c.lineTo(60,14);c.lineTo(60,40);c.lineTo(86,40);c.lineTo(86,60);c.lineTo(60,60);c.lineTo(60,86);c.lineTo(40,86);c.lineTo(40,60);c.lineTo(14,60);c.lineTo(14,40);c.lineTo(40,40);c.closePath();c.stroke();e();}},
+ leaf:{label:'Feuille', svg:'<path d="M84 16C50 18 22 34 18 66c-1 8 2 14 6 18 2-24 16-44 36-56-16 14-28 32-32 54 34 2 58-24 56-66z" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(84,16);c.quadraticCurveTo(40,20,22,52);c.quadraticCurveTo(14,72,24,84);c.quadraticCurveTo(28,60,60,28);c.moveTo(24,84);c.quadraticCurveTo(70,84,82,40);c.quadraticCurveTo(86,26,84,16);c.stroke();e();}},
+ bag:{label:'Sac', svg:'<path d="M24 34h52l4 52H20zM38 34v-6a12 12 0 0 1 24 0v6" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(24,34);c.lineTo(76,34);c.lineTo(80,86);c.lineTo(20,86);c.closePath();c.moveTo(38,34);c.lineTo(38,28);c.arc(50,28,12,Math.PI,0);c.lineTo(62,34);c.stroke();e();}},
+ crown:{label:'Couronne', svg:'<path d="M14 72L20 30l20 16 10-24 10 24 20-16 6 42zM16 84h68" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(14,72);c.lineTo(20,30);c.lineTo(40,46);c.lineTo(50,22);c.lineTo(60,46);c.lineTo(80,30);c.lineTo(86,72);c.closePath();c.moveTo(16,84);c.lineTo(84,84);c.stroke();e();}},
+ diamond:{label:'Diamant', svg:'<path d="M28 22h44l14 20L50 86 14 42zM14 42h72M28 22l12 20 10-20 10 20 12-20M40 42l10 44 10-44" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col,6);c.beginPath();c.moveTo(28,22);c.lineTo(72,22);c.lineTo(86,42);c.lineTo(50,86);c.lineTo(14,42);c.closePath();c.moveTo(14,42);c.lineTo(86,42);c.moveTo(28,22);c.lineTo(40,42);c.lineTo(50,22);c.lineTo(60,42);c.lineTo(72,22);c.moveTo(40,42);c.lineTo(50,86);c.lineTo(60,42);c.stroke();e();}},
+ mountain:{label:'Montagne', svg:'<path d="M8 82L38 30l14 22 10-14 30 44zM38 30l6 12h-12z" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(8,82);c.lineTo(38,30);c.lineTo(52,52);c.lineTo(62,38);c.lineTo(92,82);c.closePath();c.moveTo(32,42);c.lineTo(44,42);c.stroke();e();}},
+ wave:{label:'Vague', svg:'<path d="M8 42c10-12 20-12 30 0s20 12 30 0 16-10 24-4M8 66c10-12 20-12 30 0s20 12 30 0 16-10 24-4" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(8,42);c.quadraticCurveTo(23,28,38,42);c.quadraticCurveTo(53,56,68,42);c.quadraticCurveTo(80,31,92,38);c.moveTo(8,66);c.quadraticCurveTo(23,52,38,66);c.quadraticCurveTo(53,80,68,66);c.quadraticCurveTo(80,55,92,62);c.stroke();e();}},
+ star:{label:'Étoile', svg:'<path d="M50 10l11 26 28 3-21 19 6 28-24-15-24 15 6-28L11 39l28-3z" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,r=i%2?17:40;const px=50+Math.cos(a)*r,py=50+Math.sin(a)*r;i?c.lineTo(px,py):c.moveTo(px,py);}c.closePath();c.stroke();e();}},
+ shield:{label:'Blason', svg:'<path d="M50 10l34 10v26c0 24-14 38-34 46C30 84 16 70 16 46V20z" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(50,10);c.lineTo(84,20);c.lineTo(84,46);c.quadraticCurveTo(84,72,50,92);c.quadraticCurveTo(16,72,16,46);c.lineTo(16,20);c.closePath();c.stroke();e();}},
+ hexagon:{label:'Hexagone', svg:'<path d="M50 8l36 21v42L50 92 14 71V29z" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();for(let i=0;i<6;i++){const a=Math.PI/6+i*Math.PI/3;const px=50+Math.cos(a)*42,py=50+Math.sin(a)*42;i?c.lineTo(px,py):c.moveTo(px,py);}c.closePath();c.stroke();e();}},
+ flame:{label:'Flamme', svg:'<path d="M50 8c4 16 22 24 22 44a22 22 0 1 1-44 0c0-12 8-18 12-28 3 7 6 9 10 11 0-10-2-19 0-27z" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(50,8);c.quadraticCurveTo(56,26,66,36);c.quadraticCurveTo(76,48,72,64);c.quadraticCurveTo(68,84,50,86);c.quadraticCurveTo(30,86,28,64);c.quadraticCurveTo(28,50,40,36);c.quadraticCurveTo(43,43,50,35);c.quadraticCurveTo(48,22,50,8);c.stroke();e();}},
+ bolt:{label:'Éclair', svg:'<path d="M56 6L22 56h22l-6 38 36-52H50z" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(56,6);c.lineTo(22,56);c.lineTo(44,56);c.lineTo(38,94);c.lineTo(74,42);c.lineTo(50,42);c.closePath();c.stroke();e();}},
+ heart:{label:'Cœur', svg:'<path d="M50 86S14 60 14 34a18 18 0 0 1 36-6 18 18 0 0 1 36 6c0 26-36 52-36 52z" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(50,86);c.quadraticCurveTo(14,60,14,34);c.quadraticCurveTo(14,14,32,14);c.quadraticCurveTo(44,14,50,28);c.quadraticCurveTo(56,14,68,14);c.quadraticCurveTo(86,14,86,34);c.quadraticCurveTo(86,60,50,86);c.stroke();e();}},
+ camera:{label:'Photo', svg:'<rect x="10" y="30" width="80" height="52" rx="8" fill="none"/><path d="M34 30l6-12h20l6 12" fill="none"/><circle cx="50" cy="56" r="14" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.roundRect(10,30,80,52,8);c.moveTo(34,30);c.lineTo(40,18);c.lineTo(60,18);c.lineTo(66,30);c.moveTo(64,56);c.arc(50,56,14,0,7);c.stroke();e();}},
+ music:{label:'Musique', svg:'<path d="M38 78V24l44-10v52" fill="none"/><circle cx="28" cy="78" r="10" fill="none"/><circle cx="72" cy="66" r="10" fill="none"/>',
+  draw(c,x,y,s,col){const e=iconCtx(c,x,y,s,col);c.beginPath();c.moveTo(38,78);c.lineTo(38,24);c.lineTo(82,14);c.lineTo(82,66);c.moveTo(38,78);c.arc(28,78,10,0,7);c.moveTo(82,66);c.arc(72,66,10,0,7);c.stroke();e();}},
+ monogram:{label:'Monogramme', svg:'<circle cx="50" cy="50" r="40" fill="none"/>',
+  draw(c,x,y,s,col,letter){const e=iconCtx(c,x,y,s,col,6);c.beginPath();c.arc(50,50,40,0,7);c.stroke();c.font='700 44px Georgia, serif';c.textAlign='center';c.textBaseline='middle';c.fillText(letter||'A',50,53);e();}}
+};
+
+const TRADES = [
+ {id:'restaurant', name:'Restaurant & Café', icons:['cutlery','coffee','flame','crown','leaf','star']},
+ {id:'beaute', name:'Beauté & Coiffure', icons:['scissors','diamond','heart','star','crown','leaf']},
+ {id:'immo', name:'Immobilier', icons:['house','key','shield','mountain','star','monogram']},
+ {id:'tech', name:'Technologie', icons:['chip','hexagon','bolt','gear','wave','star']},
+ {id:'sport', name:'Sport & Fitness', icons:['dumbbell','ball','bolt','shield','flame','star']},
+ {id:'auto', name:'Automobile', icons:['car','wrench','gear','bolt','shield','star']},
+ {id:'sante', name:'Santé', icons:['cross','heart','leaf','shield','wave','star']},
+ {id:'commerce', name:'Commerce & Boutique', icons:['bag','star','diamond','crown','heart','monogram']},
+ {id:'artisan', name:'Artisan & BTP', icons:['wrench','house','gear','shield','mountain','hexagon']},
+ {id:'mode', name:'Mode & Luxe', icons:['diamond','crown','star','monogram','heart','bag']},
+ {id:'autre', name:'Autre', icons:['star','monogram','hexagon','shield','wave','diamond']}
+];
+
+const STYLES = [
+ {id:0, label:'Luxury Minimal', tag:'Élégance épurée', font:'serif'},
+ {id:1, label:'Vintage Badge', tag:'Badge rétro', font:'serif'},
+ {id:2, label:'Modern Bold', tag:'Fort et actuel', font:'display'},
+ {id:3, label:'Élégant Serif', tag:'Raffiné et fin', font:'serif'},
+ {id:4, label:'Monogramme', tag:'Initiales iconiques', font:'serif'},
+ {id:5, label:'Géométrique', tag:'Formes modernes', font:'sans'},
+ {id:6, label:'Tech Hexagone', tag:'Tech et précis', font:'sans'},
+ {id:7, label:'Naturel', tag:'Organique et doux', font:'sans'},
+ {id:8, label:'Sportif', tag:'Énergie et blason', font:'display'},
+ {id:9, label:'Royal', tag:'Prestige doré', font:'serif'},
+ {id:10, label:'Line Art', tag:'Trait fin minimal', font:'sans'},
+ {id:11, label:'Gradient Moderne', tag:'Dégradé vibrant', font:'sans'}
+];
+
+const EXAMPLES = [
+ {name:'Café du Matin', trade:'restaurant', style:0, icon:'coffee', palette:'marine', font:'serif', slogan:'Saveurs maison'},
+ {name:'Studio Lumière', trade:'beaute', style:3, icon:'scissors', palette:'bordeaux', font:'script', slogan:'Beauté & coiffure'},
+ {name:'Immo Horizon', trade:'immo', style:5, icon:'house', palette:'tech', font:'sans', slogan:'Votre avenir commence ici'},
+ {name:'NovaTech', trade:'tech', style:6, icon:'chip', palette:'tech', font:'sans', slogan:'Solutions digitales'},
+ {name:'FitZone', trade:'sport', style:8, icon:'dumbbell', palette:'corail', font:'display', slogan:'Dépassez vos limites'},
+ {name:'S Car Auto', trade:'auto', style:2, icon:'car', palette:'graphite', font:'display', slogan:'Votre auto, notre métier'},
+ {name:'Maison Verte', trade:'sante', style:7, icon:'leaf', palette:'foret', font:'sans', slogan:'Bien-être naturel'},
+ {name:'Mode Lumière', trade:'mode', style:9, icon:'diamond', palette:'marine', font:'serif', slogan:'Luxe & élégance'}
+];
+
+let design = {name:'Votre Entreprise', trade:'restaurant', slogan:'', style:0, icon:'coffee', palette:'marine', font:null, layout:'top', bg:'style', customColor:null};
+let paid = false;
+let currentTab = 'logo';
+
+function paletteOf(d){
+  const p = Object.assign({}, PALETTES.find(x=>x.id===d.palette) || PALETTES[0]);
+  if (d.customColor) p.primary = d.customColor;
+  return p;
+}
+function fontOf(d){
+  const fid = d.font || STYLES[d.style].font;
+  return FONTS.find(f=>f.id===fid) || FONTS[0];
+}
+function initials(name){
+  const words = name.trim().split(/\s+/).filter(Boolean);
+  if (!words.length) return 'A';
+  if (words.length === 1) return words[0].slice(0,2).toUpperCase();
+  return (words[0][0] + words[1][0]).toUpperCase();
+}
+function fitFont(ctx, text, maxWidth, baseSize, family, weight){
   let size = baseSize;
-  ctx.font = (weight||"") + " " + size + "px " + fontFamily;
-  while (ctx.measureText(text).width > maxWidth && size > 12){
+  ctx.font = (weight||'') + ' ' + size + 'px ' + family;
+  while (ctx.measureText(text).width > maxWidth && size > 10){
     size -= 2;
-    ctx.font = (weight||"") + " " + size + "px " + fontFamily;
+    ctx.font = (weight||'') + ' ' + size + 'px ' + family;
   }
   return size;
 }
-
-function drawStyle(ctx, W, H, style, name, watermark){
+function spaced(text){ return text.split('').join('  '); }
+function drawIcon(c, iconId, x, y, size, color, letter){
+  const ic = ICONS[iconId] || ICONS.star;
+  ic.draw(c, x, y, size, color, letter);
+}
+function drawSlogan(c, d, x, y, size, color, align){
+  if (!d.slogan) return;
+  c.font = '600 ' + size + 'px Arial, sans-serif';
+  c.fillStyle = color; c.textAlign = align || 'center'; c.textBaseline = 'middle';
+  c.fillText(spaced(d.slogan.toUpperCase()), x, y);
+}
+function drawName(c, d, x, y, maxW, base, color, align, upper){
+  const f = fontOf(d);
+  const txt = upper ? d.name.toUpperCase() : d.name;
+  fitFont(c, txt, maxW, base, f.family, f.weight);
+  c.fillStyle = color; c.textAlign = align || 'center'; c.textBaseline = 'middle';
+  c.fillText(txt, x, y);
+}
+function bgFill(c, W, H, d, p, darkBg, lightBg){
+  if (d.bg === 'transparent') return;
+  if (d.bg === 'dark'){ c.fillStyle = p.bg; c.fillRect(0,0,W,H); return; }
+  if (d.bg === 'light'){ c.fillStyle = p.soft; c.fillRect(0,0,W,H); return; }
+  c.fillStyle = darkBg ? p.bg : (lightBg || p.soft); c.fillRect(0,0,W,H);
+}
+function isDarkBg(d, styleDark){
+  if (d.bg === 'dark') return true;
+  if (d.bg === 'light') return false;
+  if (d.bg === 'transparent') return styleDark;
+  return styleDark;
+}
+function textColor(d, p, styleDark){ return isDarkBg(d, styleDark) ? p.text : p.darkText; }
+function iconPos(d, W, H, iconSize){
+  /* returns {ix, iy, tx, ty, align, maxW} depending on layout */
   const cx = W/2, cy = H/2;
-  ctx.clearRect(0,0,W,H);
-  ctx.textAlign = "center"; ctx.textBaseline = "middle";
-  if (style === 0){
-    ctx.fillStyle = "#ffffff"; ctx.fillRect(0,0,W,H);
-    fitFont(ctx, name, W*0.82, H*0.30, "Georgia, 'Times New Roman', serif");
-    ctx.fillStyle = "#111111"; ctx.fillText(name, cx, cy - H*0.05);
-    ctx.fillStyle = "#c9a227"; ctx.fillRect(cx - W*0.18, cy + H*0.10, W*0.36, Math.max(2,H*0.008));
-    ctx.font = (H*0.045) + "px Arial"; ctx.fillStyle = "#888888";
-    ctx.fillText("L U X U R Y   •   M I N I M A L", cx, cy + H*0.20);
-  } else if (style === 1){
-    ctx.fillStyle = "#fdf6e3"; ctx.fillRect(0,0,W,H);
-    const r = Math.min(W,H)*0.34;
-    ctx.beginPath(); ctx.arc(cx,cy,r,0,Math.PI*2); ctx.fillStyle = "#f5ecd7"; ctx.fill();
-    ctx.lineWidth = H*0.012; ctx.strokeStyle = "#1a4d2e"; ctx.stroke();
-    ctx.beginPath(); ctx.arc(cx,cy,r*0.90,0,Math.PI*2); ctx.lineWidth = H*0.006; ctx.stroke();
-    fitFont(ctx, name, r*1.55, H*0.17, "Georgia, serif", "900");
-    ctx.fillStyle = "#1a4d2e"; ctx.fillText(name, cx, cy - H*0.03);
-    ctx.font = (H*0.04) + "px Arial"; ctx.fillText("EST • 2026", cx, cy + H*0.13);
-    ctx.font = (H*0.05) + "px Arial"; ctx.fillText("🌿", cx, cy - H*0.17);
-  } else if (style === 2){
-    ctx.fillStyle = "#ffffff"; ctx.fillRect(0,0,W,H);
-    const hw = W*0.52, hh = H*0.52;
-    const grad = ctx.createLinearGradient(cx-hw/2, cy-hh/2, cx+hw/2, cy+hh/2);
-    grad.addColorStop(0,"#00aaff"); grad.addColorStop(1,"#003366");
-    ctx.beginPath();
-    ctx.moveTo(cx, cy-hh/2); ctx.lineTo(cx+hw/2, cy-hh/4); ctx.lineTo(cx+hw/2, cy+hh/4);
-    ctx.lineTo(cx, cy+hh/2); ctx.lineTo(cx-hw/2, cy+hh/4); ctx.lineTo(cx-hw/2, cy-hh/4); ctx.closePath();
-    ctx.fillStyle = grad; ctx.fill();
-    fitFont(ctx, name.toUpperCase(), hw*0.8, H*0.20, "'Arial Black', Arial, sans-serif", "900");
-    ctx.fillStyle = "#ffffff"; ctx.fillText(name.toUpperCase(), cx, cy);
-    ctx.font = (H*0.045) + "px Arial"; ctx.fillStyle = "#0077cc";
-    ctx.fillText("T E C H   •   3 D", cx, cy + hh/2 + H*0.09);
-  } else if (style === 3){
-    ctx.fillStyle = "#f9f1d8"; ctx.fillRect(0,0,W,H);
-    ctx.save(); ctx.translate(cx, cy - H*0.04); ctx.rotate(-0.05);
-    fitFont(ctx, name, W*0.82, H*0.34, "'Brush Script MT','Segoe Script',cursive");
-    ctx.fillStyle = "#111111"; ctx.fillText(name, 0, 0);
-    ctx.restore();
-    ctx.font = (H*0.045) + "px Arial"; ctx.fillStyle = "#555555";
-    ctx.fillText("C A L L I G R A P H I E", cx, cy + H*0.22);
-  } else if (style === 4){
-    ctx.fillStyle = "#111111"; ctx.fillRect(0,0,W,H);
-    const sw = W*0.46, sh = H*0.62;
-    ctx.beginPath();
-    ctx.moveTo(cx-sw/2, cy-sh/2); ctx.lineTo(cx+sw/2, cy-sh/2); ctx.lineTo(cx+sw/2, cy+sh*0.1);
-    ctx.quadraticCurveTo(cx+sw/2, cy+sh/2, cx, cy+sh/2);
-    ctx.quadraticCurveTo(cx-sw/2, cy+sh/2, cx-sw/2, cy+sh*0.1); ctx.closePath();
-    ctx.fillStyle = "#e60000"; ctx.fill();
-    ctx.lineWidth = H*0.01; ctx.strokeStyle = "#000000"; ctx.stroke();
-    ctx.save(); ctx.clip();
-    ctx.fillStyle = "#ffecec"; ctx.fillRect(cx, cy-sh/2, sw/2, sh);
-    ctx.restore();
-    fitFont(ctx, name, sw*0.85, H*0.17, "'Arial Black', Arial, sans-serif", "900");
-    ctx.fillStyle = "#111111"; ctx.fillText(name, cx, cy - H*0.10);
-    ctx.font = (H*0.11) + "px Arial"; ctx.fillText("⚽", cx, cy + H*0.06);
-    ctx.fillStyle = "#111111"; ctx.fillRect(cx-sw/2, cy+sh*0.22, sw, H*0.09);
-    ctx.font = (H*0.042) + "px Arial"; ctx.fillStyle = "#ffffff";
-    ctx.fillText("FOOTBALL CLUB • EST 2024", cx, cy + sh*0.22 + H*0.047);
-  } else {
-    ctx.fillStyle = "#1a1a1a"; ctx.fillRect(0,0,W,H);
-    const bw = W*0.66, bh = H*0.44;
-    ctx.beginPath(); ctx.roundRect(cx-bw/2, cy-bh/2, bw, bh, H*0.05);
-    const g2 = ctx.createLinearGradient(cx-bw/2, cy-bh/2, cx+bw/2, cy+bh/2);
-    g2.addColorStop(0,"#3a3a3a"); g2.addColorStop(1,"#050505");
-    ctx.fillStyle = g2; ctx.fill();
-    ctx.lineWidth = H*0.01; ctx.strokeStyle = "#c0c0c0"; ctx.stroke();
-    fitFont(ctx, name, bw*0.85, H*0.20, "'Arial Black', Arial, sans-serif", "italic 900");
-    const tg = ctx.createLinearGradient(0, cy-H*0.12, 0, cy+H*0.08);
-    tg.addColorStop(0,"#ffffff"); tg.addColorStop(0.5,"#9a9a9a"); tg.addColorStop(1,"#ffffff");
-    ctx.fillStyle = tg; ctx.fillText(name, cx, cy - H*0.03);
-    ctx.font = (H*0.045) + "px Arial"; ctx.fillStyle = "#bbbbbb";
-    ctx.fillText("⚔  C H R O M E  ⚔", cx, cy + H*0.13);
+  if (d.layout === 'left'){
+    return {ix: W*0.20, iy: cy, tx: W*0.34, ty: cy, align:'left', maxW: W*0.60};
+  }
+  if (d.layout === 'badge'){
+    return {ix: cx, iy: cy - H*0.20, tx: cx, ty: cy + H*0.14, align:'center', maxW: W*0.84, badge:true};
+  }
+  return {ix: cx, iy: cy - H*0.18, tx: cx, ty: cy + H*0.10, align:'center', maxW: W*0.84};
+}
+function drawBadge(c, x, y, r, stroke, fill){
+  c.beginPath(); c.arc(x, y, r, 0, Math.PI*2);
+  if (fill){ c.fillStyle = fill; c.fill(); }
+  c.lineWidth = Math.max(2, r*0.05); c.strokeStyle = stroke; c.stroke();
+}
+function drawLaurel(c, cx, cy, r, color){
+  c.save(); c.fillStyle = color;
+  for (let side=-1; side<=1; side+=2){
+    for (let i=0;i<7;i++){
+      const a = Math.PI*0.62 + i*0.16;
+      const px = cx + side*Math.cos(a)*r, py = cy + Math.sin(a)*r*0.92;
+      c.save(); c.translate(px, py); c.rotate(side*(a+0.6));
+      c.beginPath(); c.ellipse(0,0,r*0.13,r*0.05,0,0,Math.PI*2); c.fill(); c.restore();
+    }
+  }
+  c.restore();
+}
+
+/* ================= STYLES ================= */
+function drawLogo(c, W, H, d, watermark){
+  const p = paletteOf(d);
+  const cx = W/2, cy = H/2;
+  c.clearRect(0,0,W,H);
+  c.textAlign = 'center'; c.textBaseline = 'middle';
+  const pos = iconPos(d, W, H);
+  const iconS = Math.min(W,H)*0.30;
+  const letter = initials(d.name);
+
+  if (d.style === 0){ /* Luxury Minimal */
+    bgFill(c,W,H,d,p,false,'#ffffff');
+    const tc = textColor(d,p,false);
+    if (pos.badge) drawBadge(c, pos.ix, pos.iy, iconS*0.62, p.primary, null);
+    drawIcon(c, d.icon, pos.ix, pos.iy, iconS*0.8, p.primary, letter);
+    drawName(c, d, pos.tx, pos.ty, pos.maxW, H*0.17, tc, pos.align);
+    const ruleY = pos.ty + H*0.11, ruleX = pos.align==='left' ? pos.tx + W*0.09 : cx;
+    c.fillStyle = p.primary; c.fillRect(ruleX - W*0.09, ruleY, W*0.18, Math.max(2,H*0.006));
+    drawSlogan(c, d, pos.tx, ruleY + H*0.075, H*0.042, tc, pos.align);
+  } else if (d.style === 1){ /* Vintage Badge */
+    bgFill(c,W,H,d,p,false,'#fdf6e3');
+    const tc = textColor(d,p,false);
+    const r = Math.min(W,H)*0.36;
+    c.beginPath(); c.arc(cx,cy,r,0,Math.PI*2); c.lineWidth = H*0.012; c.strokeStyle = p.primary; c.stroke();
+    c.beginPath(); c.arc(cx,cy,r*0.9,0,Math.PI*2); c.lineWidth = H*0.005; c.stroke();
+    drawIcon(c, d.icon, cx, cy - r*0.42, r*0.52, p.primary, letter);
+    drawName(c, d, cx, cy + r*0.05, r*1.6, H*0.13, tc, 'center');
+    c.font = '700 ' + (H*0.04) + 'px Arial'; c.fillStyle = p.primary; c.textAlign='center';
+    c.fillText('★ EST • 2026 ★', cx, cy + r*0.42);
+    drawSlogan(c, d, cx, cy + r*0.62, H*0.036, tc, 'center');
+  } else if (d.style === 2){ /* Modern Bold */
+    bgFill(c,W,H,d,p,true);
+    const tc = textColor(d,p,true);
+    const sq = iconS*0.95;
+    c.fillStyle = p.primary;
+    c.beginPath(); c.roundRect(pos.ix - sq/2, pos.iy - sq/2, sq, sq, sq*0.18); c.fill();
+    drawIcon(c, d.icon, pos.ix, pos.iy, sq*0.72, isDarkBg(d,true) ? p.bg : '#ffffff', letter);
+    drawName(c, d, pos.tx, pos.ty, pos.maxW, H*0.18, tc, pos.align, true);
+    const barY = pos.ty + H*0.12;
+    c.fillStyle = p.secondary; c.fillRect(pos.align==='left' ? pos.tx : cx - W*0.14, barY, W*0.28, Math.max(3,H*0.012));
+    drawSlogan(c, d, pos.tx, barY + H*0.08, H*0.042, tc, pos.align);
+  } else if (d.style === 3){ /* Élégant Serif */
+    bgFill(c,W,H,d,p,false,'#fdfaf2');
+    const tc = textColor(d,p,false);
+    drawIcon(c, d.icon, pos.ix, pos.iy, iconS*0.66, p.primary, letter);
+    drawName(c, d, pos.tx, pos.ty, pos.maxW, H*0.16, tc, pos.align);
+    const y1 = pos.ty + H*0.105;
+    c.strokeStyle = p.primary; c.lineWidth = Math.max(1.5,H*0.004);
+    const x0 = pos.align==='left' ? pos.tx : cx - W*0.2, x1 = pos.align==='left' ? pos.tx + W*0.4 : cx + W*0.2;
+    c.beginPath(); c.moveTo(x0,y1); c.lineTo(x1,y1); c.moveTo(x0,y1+H*0.014); c.lineTo(x1,y1+H*0.014); c.stroke();
+    drawSlogan(c, d, pos.tx, y1 + H*0.08, H*0.04, tc, pos.align);
+  } else if (d.style === 4){ /* Monogramme */
+    bgFill(c,W,H,d,p,false,'#ffffff');
+    const tc = textColor(d,p,false);
+    const r = Math.min(W,H)*0.24;
+    drawBadge(c, cx, cy - H*0.14, r, p.primary, null);
+    c.beginPath(); c.arc(cx, cy - H*0.14, r*0.86, 0, Math.PI*2); c.lineWidth = Math.max(1.5,H*0.004); c.strokeStyle = p.primary; c.stroke();
+    c.font = '700 ' + (r*0.85) + 'px Georgia, serif'; c.fillStyle = tc; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText(letter, cx, cy - H*0.14 + r*0.04);
+    drawName(c, d, cx, cy + H*0.18, W*0.84, H*0.11, tc, 'center', true);
+    drawSlogan(c, d, cx, cy + H*0.28, H*0.04, p.primary, 'center');
+  } else if (d.style === 5){ /* Géométrique */
+    bgFill(c,W,H,d,p,false,'#ffffff');
+    const tc = textColor(d,p,false);
+    c.save(); c.globalAlpha = 0.16; c.fillStyle = p.primary;
+    c.beginPath(); c.arc(W*0.86, H*0.14, H*0.20, 0, Math.PI*2); c.fill();
+    c.beginPath(); c.moveTo(W*0.06,H*0.92); c.lineTo(W*0.20,H*0.68); c.lineTo(W*0.34,H*0.92); c.closePath(); c.fill();
+    c.restore();
+    if (pos.badge) drawBadge(c, pos.ix, pos.iy, iconS*0.62, p.primary, null);
+    drawIcon(c, d.icon, pos.ix, pos.iy, iconS*0.8, p.primary, letter);
+    drawName(c, d, pos.tx, pos.ty, pos.maxW, H*0.16, tc, pos.align);
+    drawSlogan(c, d, pos.tx, pos.ty + H*0.11, H*0.042, tc, pos.align);
+  } else if (d.style === 6){ /* Tech Hexagone */
+    bgFill(c,W,H,d,p,false,'#ffffff');
+    const tc = textColor(d,p,false);
+    const r = Math.min(W,H)*0.21;
+    const hx = pos.ix, hy = pos.iy;
+    const grad = c.createLinearGradient(hx-r, hy-r, hx+r, hy+r);
+    grad.addColorStop(0, p.secondary); grad.addColorStop(1, p.primary);
+    c.beginPath();
+    for (let i=0;i<6;i++){ const a = Math.PI/6 + i*Math.PI/3; const px = hx+Math.cos(a)*r, py = hy+Math.sin(a)*r; i?c.lineTo(px,py):c.moveTo(px,py); }
+    c.closePath(); c.fillStyle = grad; c.fill();
+    drawIcon(c, d.icon, hx, hy, r*1.05, '#ffffff', letter);
+    drawName(c, d, pos.tx, pos.ty, pos.maxW, H*0.155, tc, pos.align, true);
+    drawSlogan(c, d, pos.tx, pos.ty + H*0.11, H*0.042, p.primary, pos.align);
+  } else if (d.style === 7){ /* Naturel */
+    bgFill(c,W,H,d,p,false,'#f6faf1');
+    const tc = textColor(d,p,false);
+    c.save(); c.strokeStyle = p.primary; c.lineWidth = Math.max(2,H*0.006); c.globalAlpha = 0.55;
+    c.beginPath(); c.arc(cx, cy - H*0.02, Math.min(W,H)*0.34, Math.PI*1.08, Math.PI*1.92); c.stroke(); c.restore();
+    drawIcon(c, d.icon, pos.ix, pos.iy, iconS*0.78, p.primary, letter);
+    drawName(c, d, pos.tx, pos.ty, pos.maxW, H*0.16, tc, pos.align);
+    drawSlogan(c, d, pos.tx, pos.ty + H*0.11, H*0.042, tc, pos.align);
+  } else if (d.style === 8){ /* Sportif */
+    bgFill(c,W,H,d,p,true);
+    const tc = textColor(d,p,true);
+    const sw = W*0.40, sh = H*0.60;
+    c.beginPath();
+    c.moveTo(cx-sw/2, cy-sh/2); c.lineTo(cx+sw/2, cy-sh/2); c.lineTo(cx+sw/2, cy+sh*0.08);
+    c.quadraticCurveTo(cx+sw/2, cy+sh/2, cx, cy+sh/2);
+    c.quadraticCurveTo(cx-sw/2, cy+sh/2, cx-sw/2, cy+sh*0.08); c.closePath();
+    c.fillStyle = p.primary; c.fill();
+    c.save(); c.clip(); c.fillStyle = 'rgba(255,255,255,.22)'; c.fillRect(cx, cy-sh/2, sw/2, sh); c.restore();
+    drawIcon(c, d.icon, cx, cy - sh*0.18, sh*0.34, '#ffffff', letter);
+    c.save(); c.translate(cx, cy + sh*0.10); c.transform(1,0,-0.08,1,0,0);
+    const f = fontOf(d); fitFont(c, d.name.toUpperCase(), sw*0.88, H*0.115, f.family, '900');
+    c.fillStyle = '#ffffff'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText(d.name.toUpperCase(), 0, 0); c.restore();
+    drawSlogan(c, d, cx, cy + sh*0.30, H*0.038, '#ffffff', 'center');
+  } else if (d.style === 9){ /* Royal */
+    bgFill(c,W,H,d,p,true);
+    const tc = textColor(d,p,true);
+    const r = Math.min(W,H)*0.30;
+    drawLaurel(c, cx, cy - H*0.06, r, p.primary);
+    drawIcon(c, d.icon === 'monogram' ? 'crown' : d.icon, cx, cy - H*0.16, iconS*0.72, p.primary, letter);
+    drawName(c, d, cx, cy + H*0.12, W*0.84, H*0.15, tc, 'center');
+    c.fillStyle = p.primary; c.fillRect(cx - W*0.10, cy + H*0.215, W*0.20, Math.max(2,H*0.006));
+    drawSlogan(c, d, cx, cy + H*0.285, H*0.04, tc, 'center');
+  } else if (d.style === 10){ /* Line Art */
+    bgFill(c,W,H,d,p,false,'#ffffff');
+    const tc = textColor(d,p,false);
+    c.save(); c.globalAlpha = 0.9;
+    drawIcon(c, d.icon, pos.ix, pos.iy, iconS*0.72, tc, letter);
+    c.restore();
+    const f = fontOf(d);
+    const txt = spaced(d.name.toUpperCase());
+    fitFont(c, txt, pos.maxW, H*0.10, f.family, '400');
+    c.fillStyle = tc; c.textAlign = pos.align; c.textBaseline = 'middle';
+    c.fillText(txt, pos.tx, pos.ty);
+    const ly = pos.ty + H*0.09;
+    c.strokeStyle = p.primary; c.lineWidth = Math.max(1.2,H*0.003);
+    c.beginPath(); c.moveTo(pos.align==='left'?pos.tx:cx-W*0.16, ly); c.lineTo(pos.align==='left'?pos.tx+W*0.32:cx+W*0.16, ly); c.stroke();
+    drawSlogan(c, d, pos.tx, ly + H*0.07, H*0.038, tc, pos.align);
+  } else { /* Gradient Moderne */
+    if (d.bg !== 'transparent'){
+      const g = c.createLinearGradient(0,0,W,H);
+      g.addColorStop(0, p.primary); g.addColorStop(1, p.secondary);
+      c.fillStyle = g; c.fillRect(0,0,W,H);
+    }
+    const tc = '#ffffff';
+    drawBadge(c, pos.ix, pos.iy, iconS*0.60, 'rgba(255,255,255,.85)', 'rgba(255,255,255,.14)');
+    drawIcon(c, d.icon, pos.ix, pos.iy, iconS*0.74, '#ffffff', letter);
+    drawName(c, d, pos.tx, pos.ty, pos.maxW, H*0.165, tc, pos.align);
+    drawSlogan(c, d, pos.tx, pos.ty + H*0.11, H*0.042, 'rgba(255,255,255,.9)', pos.align);
+  }
+
+  if (watermark){
+    c.save();
+    c.translate(cx, cy); c.rotate(-0.42);
+    c.font = '900 ' + (H*0.15) + 'px Arial';
+    c.fillStyle = 'rgba(120,120,120,0.26)';
+    c.textAlign = 'center'; c.textBaseline = 'middle';
+    c.fillText('APERÇU', 0, 0);
+    c.restore();
+  }
+}
+
+/* ================= MAQUETTES ================= */
+function renderLogoCanvas(d, w, h, watermark){
+  const cv = document.createElement('canvas'); cv.width = w; cv.height = h;
+  drawLogo(cv.getContext('2d'), w, h, d, watermark);
+  return cv;
+}
+function drawMockup(c, W, H, d, kind, watermark){
+  const p = paletteOf(d);
+  c.clearRect(0,0,W,H);
+  if (kind === 'card'){
+    c.fillStyle = '#e9e4d8'; c.fillRect(0,0,W,H);
+    const cw = W*0.78, ch = cw*0.56, x = (W-cw)/2, y = (H-ch)/2;
+    c.save(); c.shadowColor = 'rgba(0,0,0,.25)'; c.shadowBlur = 30; c.shadowOffsetY = 14;
+    c.fillStyle = '#ffffff'; c.beginPath(); c.roundRect(x,y,cw,ch,18); c.fill(); c.restore();
+    const logo = renderLogoCanvas(Object.assign({}, d, {bg:'transparent'}), 800, 600, false);
+    c.drawImage(logo, x + cw*0.05, y + ch*0.10, cw*0.52, cw*0.39);
+    c.textAlign = 'left'; c.textBaseline = 'middle';
+    c.fillStyle = '#141a26'; c.font = '800 ' + (ch*0.09) + 'px Arial';
+    c.fillText(d.name, x + cw*0.62, y + ch*0.30);
+    c.font = '400 ' + (ch*0.062) + 'px Arial'; c.fillStyle = '#5a6478';
+    c.fillText(d.slogan || 'Votre slogan', x + cw*0.62, y + ch*0.44);
+    c.fillText('06 00 00 00 00', x + cw*0.62, y + ch*0.62);
+    c.fillText('contact@votreentreprise.fr', x + cw*0.62, y + ch*0.74);
+    c.fillStyle = p.primary; c.fillRect(x, y + ch - 10, cw, 10);
+  } else if (kind === 'sign'){
+    const grad = c.createLinearGradient(0,0,0,H);
+    grad.addColorStop(0,'#cfe0f2'); grad.addColorStop(0.62,'#eef2f7'); grad.addColorStop(0.62,'#9aa3ad'); grad.addColorStop(1,'#7d8794');
+    c.fillStyle = grad; c.fillRect(0,0,W,H);
+    c.fillStyle = '#d8d2c4'; c.fillRect(W*0.06, H*0.10, W*0.88, H*0.52);
+    c.fillStyle = p.bg; c.fillRect(W*0.06, H*0.10, W*0.88, H*0.26);
+    const logo = renderLogoCanvas(Object.assign({}, d, {bg:'transparent'}), 1000, 750, false);
+    c.drawImage(logo, W*0.24, H*0.085, W*0.52, W*0.39);
+    c.fillStyle = '#3c4656';
+    c.fillRect(W*0.12, H*0.40, W*0.20, H*0.22); c.fillRect(W*0.68, H*0.40, W*0.20, H*0.22);
+    c.fillStyle = '#2c3442'; c.fillRect(W*0.42, H*0.40, W*0.16, H*0.22);
+    c.fillStyle = 'rgba(255,255,255,.25)'; c.fillRect(W*0.12, H*0.40, W*0.20, H*0.05); c.fillRect(W*0.68, H*0.40, W*0.20, H*0.05);
+  } else { /* social */
+    c.fillStyle = '#f0f2f5'; c.fillRect(0,0,W,H);
+    c.fillStyle = '#ffffff'; c.beginPath(); c.roundRect(W*0.18, H*0.08, W*0.64, H*0.84, 24); c.fill();
+    c.fillStyle = p.bg; c.fillRect(W*0.18, H*0.08, W*0.64, H*0.20);
+    const logo = renderLogoCanvas(Object.assign({}, d, {bg:'transparent'}), 800, 600, false);
+    const av = W*0.30, ax = W/2 - av/2, ay = H*0.20;
+    c.save(); c.beginPath(); c.arc(W/2, ay + av/2, av/2, 0, Math.PI*2); c.clip();
+    c.fillStyle = p.soft; c.fillRect(ax, ay, av, av);
+    c.drawImage(logo, ax - av*0.18, ay - av*0.10, av*1.36, av*1.02);
+    c.restore();
+    c.lineWidth = 6; c.strokeStyle = p.primary; c.beginPath(); c.arc(W/2, ay + av/2, av/2, 0, Math.PI*2); c.stroke();
+    c.textAlign = 'center'; c.textBaseline = 'middle';
+    c.fillStyle = '#141a26'; c.font = '800 ' + (H*0.045) + 'px Arial';
+    c.fillText(d.name, W/2, ay + av + H*0.07);
+    c.font = '400 ' + (H*0.032) + 'px Arial'; c.fillStyle = '#5a6478';
+    c.fillText(d.slogan || 'Votre slogan ici', W/2, ay + av + H*0.13);
+    c.fillStyle = p.primary; c.beginPath(); c.roundRect(W/2 - W*0.11, ay + av + H*0.19, W*0.22, H*0.055, 999); c.fill();
+    c.fillStyle = '#ffffff'; c.font = '700 ' + (H*0.03) + 'px Arial';
+    c.fillText('Suivre', W/2, ay + av + H*0.218);
   }
   if (watermark){
-    ctx.save();
-    ctx.translate(cx, cy); ctx.rotate(-0.42);
-    ctx.font = "900 " + (H*0.16) + "px Arial";
-    ctx.fillStyle = "rgba(120,120,120,0.28)";
-    ctx.fillText("APERÇU", 0, 0);
-    ctx.restore();
+    c.save(); c.translate(W/2, H/2); c.rotate(-0.42);
+    c.font = '900 ' + (H*0.13) + 'px Arial'; c.fillStyle = 'rgba(120,120,120,0.22)';
+    c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('APERÇU', 0, 0); c.restore();
   }
 }
 
-function buildGrid(){
-  const grid = document.getElementById('grid');
-  grid.innerHTML = "";
-  STYLES.forEach(s => {
-    const card = document.createElement('div');
-    card.className = "gcard" + (s.id === selectedStyle ? " selected" : "");
-    card.id = "card-" + s.id;
-    const cv = document.createElement('canvas');
-    cv.width = 800; cv.height = 600;
-    cv.setAttribute('role','img');
-    cv.setAttribute('aria-label', "Aperçu du style " + s.label + " pour " + currentName);
-    drawStyle(cv.getContext('2d'), 800, 600, s.id, currentName, !paid);
-    const h = document.createElement('h3'); h.textContent = s.label;
-    const btns = document.createElement('div'); btns.className = "btns";
-    const bSel = document.createElement('button'); bSel.className = "sel";
-    bSel.textContent = s.id === selectedStyle ? "✓ Style choisi" : "Choisir ce style";
-    bSel.setAttribute('aria-pressed', s.id === selectedStyle ? "true" : "false");
-    bSel.onclick = () => selectLogo(s.id);
-    const bPay = document.createElement('button'); bPay.className = "pay";
-    bPay.textContent = paid ? "Télécharger (payé)" : "Débloquer — 19 €";
-    bPay.onclick = () => { selectLogo(s.id); paid ? downloadFinal('png') : goPay(); };
-    const bDl = document.createElement('button'); bDl.className = "dl";
-    bDl.textContent = paid ? "PNG HD" : "Aperçu gratuit";
-    bDl.onclick = () => { selectLogo(s.id); paid ? downloadFinal('png') : downloadPreview(s.id); };
-    btns.append(bSel, bPay, bDl);
-    card.append(cv, h, btns);
-    grid.appendChild(card);
+/* ================= SVG ================= */
+function escXml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function svgIconGroup(d, x, y, size, color){
+  const ic = ICONS[d.icon] || ICONS.star;
+  const sc = size/100;
+  let inner = ic.svg;
+  if (d.icon === 'monogram'){
+    inner = '<circle cx="50" cy="50" r="40" fill="none"/><text x="50" y="64" font-family="Georgia, serif" font-size="42" font-weight="bold" fill="' + color + '" text-anchor="middle">' + escXml(initials(d.name)) + '</text>';
+  }
+  return '<g transform="translate(' + (x-size/2) + ' ' + (y-size/2) + ') scale(' + sc + ')" stroke="' + color + '" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">' + inner + '</g>';
+}
+function buildSVG(d, pngDataUrl){
+  const p = paletteOf(d), f = fontOf(d);
+  const W = 2000, H = 1500, cx = 1000, cy = 750;
+  const styleDark = [2,8,9,11].includes(d.style);
+  const tc = textColor(d, p, styleDark);
+  const iconColor = d.style === 11 ? '#ffffff' : p.primary;
+  let bg = '';
+  if (d.bg !== 'transparent'){
+    if (d.style === 11){
+      bg = '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="' + p.primary + '"/><stop offset="1" stop-color="' + p.secondary + '"/></linearGradient></defs><rect width="2000" height="1500" fill="url(#g)"/>';
+    } else {
+      bg = '<rect width="2000" height="1500" fill="' + (isDarkBg(d, styleDark) ? p.bg : p.soft) + '"/>';
+    }
+  }
+  const pos = iconPos(d, W, H);
+  const iconS = 450;
+  const nameTxt = [2,6,8,10].includes(d.style) ? d.name.toUpperCase() : d.name;
+  const nameSize = Math.max(60, Math.min(260, Math.floor(1700 / Math.max(6, nameTxt.length) * 1.6)));
+  let deco = '';
+  if (pos.badge || d.style === 11){
+    deco = '<circle cx="' + pos.ix + '" cy="' + pos.iy + '" r="' + (iconS*0.60) + '" fill="none" stroke="' + iconColor + '" stroke-width="10"/>';
+  }
+  if (d.style === 1){
+    deco = '<circle cx="1000" cy="750" r="540" fill="none" stroke="' + p.primary + '" stroke-width="14"/><circle cx="1000" cy="750" r="486" fill="none" stroke="' + p.primary + '" stroke-width="6"/>';
+  }
+  if (d.style === 6){
+    const r = 315; let pts = '';
+    for (let i=0;i<6;i++){ const a = Math.PI/6 + i*Math.PI/3; pts += (pos.ix + Math.cos(a)*r).toFixed(0) + ',' + (pos.iy + Math.sin(a)*r).toFixed(0) + ' '; }
+    deco = '<polygon points="' + pts + '" fill="' + p.primary + '"/>';
+  }
+  if (d.style === 4){
+    deco = '<circle cx="1000" cy="540" r="360" fill="none" stroke="' + p.primary + '" stroke-width="12"/><text x="1000" y="660" font-family="Georgia, serif" font-size="300" font-weight="bold" fill="' + tc + '" text-anchor="middle">' + escXml(initials(d.name)) + '</text>';
+  }
+  const iconSvg = (d.style === 4) ? '' : svgIconGroup(d, pos.ix, pos.iy, d.style === 6 ? 330 : iconS*0.8, d.style === 6 ? '#ffffff' : iconColor);
+  const nameY = d.style === 4 ? 1020 : pos.ty + 40;
+  const sloganSvg = d.slogan ? '<text x="' + pos.tx + '" y="' + (nameY + 150) + '" font-family="Arial, sans-serif" font-size="62" font-weight="600" letter-spacing="10" fill="' + tc + '" text-anchor="' + (pos.align === 'left' ? 'start' : 'middle') + '">' + escXml(d.slogan.toUpperCase()) + '</text>' : '';
+  const ruleSvg = [0,3,9,10].includes(d.style) ? '<rect x="' + (cx-180) + '" y="' + (nameY + 55) + '" width="360" height="8" fill="' + p.primary + '"/>' : '';
+  const note = pngDataUrl ? '<!-- Aperçu PNG intégré : ' + pngDataUrl.slice(0,40) + '… -->' : '';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1500" viewBox="0 0 2000 1500">' + note + bg + deco + iconSvg +
+    '<text x="' + pos.tx + '" y="' + nameY + '" font-family="' + escXml(f.family) + '" font-size="' + nameSize + '" font-weight="' + f.weight + '" fill="' + tc + '" text-anchor="' + (pos.align === 'left' ? 'start' : 'middle') + '">' + escXml(nameTxt) + '</text>' +
+    ruleSvg + sloganSvg + '</svg>';
+}
+
+/* ================= FICHE DE MARQUE ================= */
+function drawBrandSheet(c, W, H, d){
+  const p = paletteOf(d), f = fontOf(d);
+  c.fillStyle = '#ffffff'; c.fillRect(0,0,W,H);
+  c.textAlign = 'left'; c.textBaseline = 'middle';
+  c.fillStyle = '#0a1931'; c.font = '900 ' + (H*0.045) + 'px Arial';
+  c.fillText('FICHE DE MARQUE', W*0.06, H*0.07);
+  c.font = '400 ' + (H*0.026) + 'px Arial'; c.fillStyle = '#5a6478';
+  c.fillText(d.name + ' — créée avec LOGOMAKER par Ahmad Hilal Design', W*0.06, H*0.115);
+  const logo = renderLogoCanvas(d, 1200, 900, false);
+  c.drawImage(logo, W*0.06, H*0.16, W*0.88, W*0.66);
+  const swatches = [
+    ['Couleur principale', p.primary], ['Couleur secondaire', p.secondary],
+    ['Fond foncé', p.bg], ['Fond clair', p.soft], ['Texte', p.darkText]
+  ];
+  const sy = H*0.16 + W*0.66 + H*0.04;
+  swatches.forEach((s, i) => {
+    const x = W*0.06 + i * (W*0.176);
+    c.fillStyle = s[1]; c.beginPath(); c.roundRect(x, sy, W*0.15, H*0.07, 12); c.fill();
+    c.strokeStyle = '#d8d2c4'; c.stroke();
+    c.fillStyle = '#141a26'; c.font = '700 ' + (H*0.022) + 'px Arial';
+    c.fillText(s[1].toUpperCase(), x, sy + H*0.095);
+    c.font = '400 ' + (H*0.019) + 'px Arial'; c.fillStyle = '#5a6478';
+    c.fillText(s[0], x, sy + H*0.125);
   });
+  c.fillStyle = '#141a26'; c.font = '700 ' + (H*0.026) + 'px Arial';
+  c.fillText('Typographie : ' + f.name, W*0.06, sy + H*0.185);
+  c.font = '400 ' + (H*0.022) + 'px Arial'; c.fillStyle = '#5a6478';
+  c.fillText('Style : ' + STYLES[d.style].label + ' • Palette : ' + p.name, W*0.06, sy + H*0.225);
 }
 
-function selectLogo(i){
-  selectedStyle = i;
-  document.querySelectorAll('.gcard').forEach(c => c.classList.remove('selected'));
-  const card = document.getElementById('card-' + i);
-  if (card) card.classList.add('selected');
-  buildGrid();
+/* ================= INTERFACE ================= */
+function $(id){ return document.getElementById(id); }
+function saveDesign(){
+  try { localStorage.setItem('logomaker_design', JSON.stringify(design)); } catch(e) {}
 }
-
+function loadDesign(){
+  try {
+    const s = JSON.parse(localStorage.getItem('logomaker_design') || 'null');
+    if (s && s.name) design = Object.assign(design, s);
+  } catch(e) {}
+}
 function showError(msg){
-  const e = document.getElementById('errBox');
-  e.textContent = msg; e.style.display = msg ? "block" : "none";
+  const e = $('errBox'); if (!e) return;
+  e.textContent = msg; e.style.display = msg ? 'block' : 'none';
 }
-
-function generate(scroll){
-  const input = document.getElementById('name');
-  const n = input.value.trim();
-  if (!n){ showError("Entrez le nom de votre entreprise pour créer vos logos."); input.focus(); return; }
-  if (n.length > 40){ showError("Le nom est trop long (40 caractères maximum). Essayez une version plus courte."); return; }
-  showError("");
-  currentName = n;
-  buildGrid();
-  if (scroll) document.getElementById('results').scrollIntoView({behavior:'smooth'});
-}
-
-function goPay(){
-  if (!currentName){ showError("Créez d'abord vos logos, puis choisissez un style."); window.scrollTo({top:0,behavior:'smooth'}); return; }
-  if (!STRIPE_PAYMENT_LINK){
-    alert("Le paiement en ligne arrive très bientôt. En attendant, contactez-nous à contact@ahmadhilal-design.fr pour recevoir votre logo.");
-    return;
-  }
-  try { localStorage.setItem('logomaker_pending', JSON.stringify({name: currentName, style: selectedStyle})); } catch(e) {}
-  const url = STRIPE_PAYMENT_LINK + (STRIPE_PAYMENT_LINK.includes('?') ? '&' : '?') +
-    'client_reference_id=' + encodeURIComponent(currentName + '|' + selectedStyle);
-  window.location.href = url;
-}
-
-function downloadPreview(style){
-  const c = document.createElement('canvas'); c.width = 800; c.height = 600;
-  drawStyle(c.getContext('2d'), 800, 600, style, currentName, true);
-  triggerDownload(c.toDataURL('image/png'), fileName('apercu') + '.png');
-}
-
-function downloadFinal(format){
-  if (!paid){ goPay(); return; }
-  if (format === 'png'){
-    const c = document.createElement('canvas'); c.width = 2000; c.height = 1500;
-    drawStyle(c.getContext('2d'), 2000, 1500, selectedStyle, currentName, false);
-    triggerDownload(c.toDataURL('image/png'), fileName('logo') + '.png');
-  } else {
-    const svg = buildSVG(selectedStyle, currentName);
-    const blob = new Blob([svg], {type:'image/svg+xml'});
-    triggerDownload(URL.createObjectURL(blob), fileName('logo') + '.svg');
-  }
-}
-
-function buildSVG(style, name){
-  const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-  const n = esc(name);
-  const size = Math.max(28, Math.min(150, Math.floor(1500 / Math.max(6, name.length))));
-  const conf = [
-    {bg:'#ffffff', fill:'#111111', font:"Georgia, serif", sub:'LUXURY • MINIMAL', subFill:'#888888'},
-    {bg:'#fdf6e3', fill:'#1a4d2e', font:"Georgia, serif", sub:'EST • 2026', subFill:'#1a4d2e'},
-    {bg:'#ffffff', fill:'#003366', font:"Arial, sans-serif", sub:'TECH • 3D', subFill:'#0077cc'},
-    {bg:'#f9f1d8', fill:'#111111', font:"'Brush Script MT', cursive", sub:'CALLIGRAPHIE', subFill:'#555555'},
-    {bg:'#111111', fill:'#ffffff', font:"Arial, sans-serif", sub:'FOOTBALL CLUB • EST 2024', subFill:'#ffffff'},
-    {bg:'#1a1a1a', fill:'#e8e8e8', font:"Arial, sans-serif", sub:'CHROME', subFill:'#bbbbbb'}
-  ][style];
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1500" viewBox="0 0 2000 1500">` +
-    `<rect width="2000" height="1500" fill="${conf.bg}"/>` +
-    `<text x="1000" y="720" font-family="${conf.font}" font-size="${size}" font-weight="bold" fill="${conf.fill}" text-anchor="middle">${n}</text>` +
-    `<text x="1000" y="880" font-family="Arial, sans-serif" font-size="54" letter-spacing="8" fill="${conf.subFill}" text-anchor="middle">${conf.sub}</text></svg>`;
-}
-
 function fileName(kind){
-  return (currentName || 'logo').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'') + '-' + kind;
+  return (design.name || 'logo').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'') + '-' + kind;
 }
 function triggerDownload(href, name){
   const a = document.createElement('a'); a.href = href; a.download = name; a.click();
 }
+function tradeIcons(){
+  const t = TRADES.find(x=>x.id===design.trade) || TRADES[TRADES.length-1];
+  const rest = Object.keys(ICONS).filter(k=>!t.icons.includes(k));
+  return t.icons.concat(rest);
+}
+function buildStyleGrid(){
+  const grid = $('styleGrid'); if (!grid) return;
+  grid.innerHTML = '';
+  STYLES.forEach(s => {
+    const card = document.createElement('div');
+    card.className = 'scard' + (s.id === design.style ? ' selected' : '');
+    card.setAttribute('role','option');
+    card.setAttribute('aria-selected', s.id === design.style ? 'true' : 'false');
+    card.setAttribute('tabindex','0');
+    const cv = document.createElement('canvas'); cv.width = 640; cv.height = 480;
+    cv.setAttribute('role','img');
+    cv.setAttribute('aria-label', 'Style ' + s.label + ' pour ' + design.name);
+    drawLogo(cv.getContext('2d'), 640, 480, Object.assign({}, design, {style:s.id, font:design.font}), !paid);
+    const h = document.createElement('h3'); h.textContent = s.label;
+    const tag = document.createElement('p'); tag.className = 'tag'; tag.textContent = s.tag;
+    const ch = document.createElement('p'); ch.className = 'chosen'; ch.textContent = '✓ Style choisi';
+    card.append(cv, h, tag, ch);
+    const pick = () => { design.style = s.id; refresh(); };
+    card.addEventListener('click', pick);
+    card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); pick(); } });
+    grid.appendChild(card);
+  });
+}
+function buildIconGrid(){
+  const grid = $('iconGrid'); if (!grid) return;
+  grid.innerHTML = '';
+  const suggested = (TRADES.find(x=>x.id===design.trade) || TRADES[0]).icons;
+  tradeIcons().forEach(id => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-pressed', id === design.icon ? 'true' : 'false');
+    b.title = ICONS[id].label + (suggested.includes(id) ? ' (suggérée pour votre secteur)' : '');
+    b.setAttribute('aria-label', 'Icône ' + ICONS[id].label);
+    const cv = document.createElement('canvas'); cv.width = 96; cv.height = 96;
+    drawIcon(cv.getContext('2d'), id, 48, 48, 76, suggested.includes(id) ? '#e8c85a' : '#e8edf7', initials(design.name));
+    b.appendChild(cv);
+    b.addEventListener('click', () => { design.icon = id; refresh(); });
+    grid.appendChild(b);
+  });
+}
+function buildPalettes(){
+  const row = $('paletteRow'); if (!row) return;
+  row.innerHTML = '';
+  PALETTES.forEach(p => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-pressed', (p.id === design.palette && !design.customColor) ? 'true' : 'false');
+    b.innerHTML = '<span class="sw"><i style="background:' + p.primary + '"></i><i style="background:' + p.secondary + '"></i><i style="background:' + p.bg + '"></i></span>' + p.name;
+    b.addEventListener('click', () => { design.palette = p.id; design.customColor = null; refresh(); });
+    row.appendChild(b);
+  });
+}
+function buildSeg(rowId, items, current, onPick){
+  const row = $(rowId); if (!row) return;
+  row.innerHTML = '';
+  items.forEach(it => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = it.name;
+    b.setAttribute('aria-pressed', it.id === current ? 'true' : 'false');
+    b.addEventListener('click', () => onPick(it.id));
+    row.appendChild(b);
+  });
+}
+function drawStage(){
+  const cv = $('stageCanvas'); if (!cv) return;
+  const c = cv.getContext('2d');
+  if (currentTab === 'logo') drawLogo(c, cv.width, cv.height, design, !paid);
+  else drawMockup(c, cv.width, cv.height, design, currentTab, !paid);
+  cv.setAttribute('aria-label', 'Aperçu ' + currentTab + ' de votre logo ' + design.name);
+}
+function refresh(){
+  saveDesign();
+  buildStyleGrid();
+  buildIconGrid();
+  buildPalettes();
+  buildSeg('fontRow', FONTS, design.font || STYLES[design.style].font, id => { design.font = id; refresh(); });
+  buildSeg('layoutRow', [{id:'top',name:'Icône en haut'},{id:'left',name:'Icône à gauche'},{id:'badge',name:'Badge'}], design.layout, id => { design.layout = id; refresh(); });
+  buildSeg('bgRow', [{id:'style',name:'Fond du style'},{id:'dark',name:'Foncé'},{id:'light',name:'Clair'},{id:'transparent',name:'Transparent'}], design.bg, id => { design.bg = id; refresh(); });
+  drawStage();
+  const se = $('sloganEdit'); if (se && se.value !== design.slogan) se.value = design.slogan;
+}
+function generate(scroll){
+  const input = $('name');
+  const n = input.value.trim();
+  if (!n){ showError('Entrez le nom de votre entreprise pour créer vos logos.'); input.focus(); return; }
+  if (n.length > 40){ showError('Le nom est trop long (40 caractères maximum). Essayez une version plus courte.'); return; }
+  showError('');
+  design.name = n;
+  design.trade = $('trade').value;
+  design.slogan = $('slogan').value.trim();
+  const t = TRADES.find(x=>x.id===design.trade);
+  if (t && !t.icons.includes(design.icon)) design.icon = t.icons[0];
+  refresh();
+  if (scroll) $('styleGrid').scrollIntoView({behavior:'smooth', block:'center'});
+}
+function goPay(){
+  if (!design.name || design.name === 'Votre Entreprise'){ showError("Créez d'abord vos logos, puis personnalisez votre préféré."); window.scrollTo({top:0,behavior:'smooth'}); return; }
+  if (!STRIPE_PAYMENT_LINK){
+    alert("Le paiement en ligne arrive très bientôt. En attendant, contactez-nous à contact@ahmadhilal-design.fr pour recevoir votre logo.");
+    return;
+  }
+  try { localStorage.setItem('logomaker_pending', JSON.stringify({name: design.name, style: design.style, design: design})); } catch(e) {}
+  saveDesign();
+  const url = STRIPE_PAYMENT_LINK + (STRIPE_PAYMENT_LINK.includes('?') ? '&' : '?') +
+    'client_reference_id=' + encodeURIComponent(design.name + '|' + design.style);
+  window.location.href = url;
+}
+function downloadFinal(kind){
+  if (!paid){ goPay(); return; }
+  if (kind === 'svg'){
+    const png = renderLogoCanvas(design, 800, 600, false).toDataURL('image/png');
+    const blob = new Blob([buildSVG(design, png)], {type:'image/svg+xml'});
+    triggerDownload(URL.createObjectURL(blob), fileName('logo') + '.svg');
+    return;
+  }
+  if (kind === 'brand'){
+    const c = document.createElement('canvas'); c.width = 1600; c.height = 1600;
+    drawBrandSheet(c.getContext('2d'), 1600, 1600, design);
+    triggerDownload(c.toDataURL('image/png'), fileName('fiche-de-marque') + '.png');
+    return;
+  }
+  const d2 = Object.assign({}, design);
+  if (kind === 'transparent') d2.bg = 'transparent';
+  if (kind === 'dark') d2.bg = 'dark';
+  if (kind === 'light') d2.bg = 'light';
+  const c = renderLogoCanvas(d2, 2000, 1500, false);
+  triggerDownload(c.toDataURL('image/png'), fileName('logo' + (kind === 'png' ? '' : '-' + kind)) + '.png');
+}
+function downloadPreview(){
+  const c = renderLogoCanvas(design, 800, 600, true);
+  triggerDownload(c.toDataURL('image/png'), fileName('apercu') + '.png');
+}
 
-document.getElementById('genForm').addEventListener('submit', e => { e.preventDefault(); generate(true); });
+/* ===== Vitrine animée + galerie ===== */
+let showIdx = 0, showTimer = null;
+function exampleDesign(ex){
+  return {name:ex.name, trade:ex.trade, slogan:ex.slogan, style:ex.style, icon:ex.icon, palette:ex.palette, font:ex.font, layout:'top', bg:'style', customColor:null};
+}
+function drawShowcase(){
+  const cv = $('showCanvas'); if (!cv) return;
+  const ex = EXAMPLES[showIdx % EXAMPLES.length];
+  cv.style.opacity = '0';
+  setTimeout(() => {
+    drawLogo(cv.getContext('2d'), cv.width, cv.height, exampleDesign(ex), false);
+    cv.style.opacity = '1';
+    const cap = $('showCap');
+    if (cap) cap.textContent = ex.name + ' — style ' + STYLES[ex.style].label;
+    const dots = $('showDots');
+    if (dots){ dots.innerHTML = ''; EXAMPLES.forEach((_, i) => { const d = document.createElement('i'); if (i === showIdx % EXAMPLES.length) d.className = 'on'; dots.appendChild(d); }); }
+  }, 220);
+}
+function buildGallery(){
+  const g = $('galGrid'); if (!g) return;
+  g.innerHTML = '';
+  EXAMPLES.forEach(ex => {
+    const card = document.createElement('div'); card.className = 'gal';
+    const cv = document.createElement('canvas'); cv.width = 640; cv.height = 480;
+    cv.setAttribute('role','img');
+    cv.setAttribute('aria-label', 'Exemple de logo ' + ex.name + ', style ' + STYLES[ex.style].label);
+    drawLogo(cv.getContext('2d'), 640, 480, exampleDesign(ex), false);
+    const p = document.createElement('p');
+    const tradeName = (TRADES.find(t=>t.id===ex.trade) || {}).name || '';
+    p.innerHTML = '';
+    p.appendChild(document.createTextNode(ex.name));
+    const s = document.createElement('span'); s.textContent = tradeName + ' • ' + STYLES[ex.style].label;
+    p.appendChild(s);
+    card.append(cv, p);
+    g.appendChild(card);
+  });
+}
 
-const params = new URLSearchParams(location.search);
-if (params.get('paid') === '1'){
-  paid = true;
-  let ref = params.get('ref') || '';
-  if (!ref.includes('|')){
+/* ===== Initialisation ===== */
+function init(){
+  loadDesign();
+  const tradeSel = $('trade');
+  TRADES.forEach(t => {
+    const o = document.createElement('option'); o.value = t.id; o.textContent = t.name;
+    tradeSel.appendChild(o);
+  });
+  tradeSel.value = design.trade;
+  if (design.name && design.name !== 'Votre Entreprise') $('name').value = design.name;
+  $('slogan').value = design.slogan || '';
+  $('sloganEdit').value = design.slogan || '';
+
+  const params = new URLSearchParams(location.search);
+  if (params.get('paid') === '1'){
+    paid = true;
     try {
       const saved = JSON.parse(localStorage.getItem('logomaker_pending') || 'null');
-      if (saved && saved.name) ref = saved.name + '|' + saved.style;
+      if (saved && saved.design) design = Object.assign(design, saved.design);
+      else if (saved && saved.name){ design.name = saved.name; design.style = saved.style || 0; }
     } catch(e) {}
+    $('name').value = design.name;
+    $('successBox').style.display = 'block';
+    const pb = $('payBtn'); if (pb) pb.textContent = '✓ Logo débloqué — merci !';
+    const pn = $('payNote'); if (pn) pn.textContent = 'Vos fichiers premium sont débloqués ci-dessus. Vous pouvez continuer à ajuster le design et retélécharger vos fichiers à jour.';
   }
-  if (ref.includes('|')){
-    const [nm, st] = ref.split('|');
-    currentName = nm; selectedStyle = parseInt(st, 10) || 0;
-    document.getElementById('name').value = nm;
+
+  $('genForm').addEventListener('submit', e => { e.preventDefault(); generate(true); });
+  tradeSel.addEventListener('change', () => {
+    design.trade = tradeSel.value;
+    const t = TRADES.find(x=>x.id===design.trade);
+    if (t) design.icon = t.icons[0];
+    refresh();
+  });
+  $('slogan').addEventListener('input', () => { design.slogan = $('slogan').value.trim(); refresh(); });
+  $('sloganEdit').addEventListener('input', () => { design.slogan = $('sloganEdit').value.trim(); $('slogan').value = design.slogan; refresh(); });
+  $('customColor').addEventListener('input', () => { design.customColor = $('customColor').value; refresh(); });
+  document.querySelectorAll('.tabs button').forEach(b => {
+    b.addEventListener('click', () => {
+      currentTab = b.dataset.tab;
+      document.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+      drawStage();
+    });
+  });
+  $('payBtn').addEventListener('click', () => { paid ? downloadFinal('png') : goPay(); });
+  $('previewBtn').addEventListener('click', downloadPreview);
+  document.querySelectorAll('[data-dl]').forEach(b => b.addEventListener('click', () => downloadFinal(b.dataset.dl)));
+
+  refresh();
+  buildGallery();
+  drawShowcase();
+  const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduced){
+    showTimer = setInterval(() => { showIdx++; drawShowcase(); }, 3200);
   }
-  document.getElementById('successBox').style.display = 'block';
+  if ('IntersectionObserver' in window && !reduced){
+    const io = new IntersectionObserver(entries => entries.forEach(en => { if (en.isIntersecting) en.target.classList.add('in'); }), {threshold: 0.12});
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  } else {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+  }
 }
-if (!currentName){ currentName = "Votre Entreprise"; }
-buildGrid();
+if (typeof document !== 'undefined' && document.getElementById && document.getElementById('genForm')) init();
 </script>
 </body>
 </html>
