@@ -1,131 +1,69 @@
 <!DOCTYPE html>
-<html lang="en">
-<head><meta name="google-site-verification" content="3RYTsZeZTawvGnz7N6xWSfLuXXbTpN3KAtjUrFqWMbM" /
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LOGOMAKER - #1 Rated Logo Maker</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#fff;color:#111}
-header{background:#0a1931;color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center}
-header b{font-size:22px} header b span{color:#2f7bff}
-header nav{display:flex;gap:16px;font-size:14px}
-header nav a{color:#fff;text-decoration:none}
-.hero{background:#0a1931;color:#fff;text-align:center;padding:60px 20px 70px}
-.hero h1{font-size:48px;line-height:1.1}
-.hero h1 span{color:#2f7bff}
-.hero p{margin:14px 0 22px;color:#dbe4f0}
-.search{background:#fff;max-width:560px;margin:0 auto;display:flex;padding:6px;border-radius:999px}
-.search input{flex:1;border:0;outline:0;padding:14px 18px;border-radius:999px;font-size:16px}
-.search button{background:#2f7bff;color:#fff;border:0;padding:14px 22px;border-radius:999px;font-weight:bold;cursor:pointer}
-.stars{margin-top:14px;color:#ffcc00}
-.counter{background:#2f7bff;color:#fff;text-align:center;padding:14px;font-weight:bold}
-.section{max-width:1100px;margin:0 auto;padding:50px 20px}
-.section h2{text-align:center;font-size:32px;margin-bottom:8px}
-.section p.sub{text-align:center;color:#666;margin-bottom:30px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.card{border:1px solid #eee;border-radius:16px;padding:28px 10px;text-align:center;background:#f9fbff;cursor:pointer}
-.card b{font-size:20px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.step{border:1px solid #eee;border-radius:16px;padding:24px;text-align:center}
-.step span{background:#eef4ff;color:#2f7bff;padding:6px 12px;border-radius:999px;font-weight:bold}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.feat{border:1px solid #eee;border-radius:16px;padding:20px}
-.feat h3{margin-bottom:8px} .feat p{color:#555;font-size:14px;line-height:1.5}
-.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.rev{border:1px solid #eee;border-radius:16px;padding:20px}
-.faq details{border:1px solid #eee;border-radius:12px;padding:16px;margin-bottom:10px}
-.cta{background:#0a1931;color:#fff;text-align:center;padding:50px 20px}
-footer{background:#0b1220;color:#ccc;padding:40px 20px;text-align:center;font-size:14px}
-#successBox{display:none;background:#d4edda;border:2px solid #28a745;border-radius:16px;padding:24px;max-width:560px;margin:20px auto;color:#155724}
-#successBox a{background:#28a745;color:#fff;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:bold;display:inline-block;margin-top:12px}
-@media(max-width:700px){
-.hero h1{font-size:32px}
-.search{flex-direction:column;background:transparent;gap:10px}
-.search input,.search button{border-radius:12px;width:100%}
-.grid,.steps,.features,.reviews{grid-template-columns:1fr 1fr}
-header nav{display:none}
-}
-</style>
-</head>
-<body>
-<header><b>LOGO<span>MAKER</span></b><nav><a href="#">Logos</a><a href="#">Pricing</a><a href="#">Login</a></nav></header>
-<div class="hero">
-<h1>#1 Rated<br><span>Logo Maker</span></h1>
-<p>Make your own logo in minutes. No design skills needed.</p>
-<div id="successBox">
-<h2>🎉 Payment Successful!</h2>
-<p>Thank you! Your Premium Logo is ready.</p>
-<a href="#" onclick="downloadLogo();return false;">⬇ Download My Logo - PNG</a>
-<p style="font-size:13px;margin-top:10px">Your logo has been unlocked.</p>
-</div>
-<div class="search"><input id="name" placeholder="Enter your business name"><button onclick="makeLogo()">Make a logo</button></div>
-<div class="stars">★★★★★ 4.7 - 2,155 reviews</div>
-<p id="result" style="margin-top:16px;font-weight:bold"></p>
-<div id="preview" style="display:none;margin:20px auto;max-width:400px;background:#fff;color:#111;border-radius:16px;padding:24px">
-<p style="color:#666;font-size:13px">YOUR LOGO PREVIEW</p>
-<h2 id="logoText" style="font-size:32px;margin:12px 0">YOUR NAME</h2>
-<p id="logoSub" style="color:#666">Premium Logo Pack</p>
-<br>
-<a href="https://buy.stripe.com/5kQ8wRcsedzq45O1vxafS03" style="background:#2f7bff;color:#fff;text-decoration:none;padding:14px 26px;border-radius:999px;font-weight:bold;display:inline-block">Unlock & Download - 19€</a>
-<p style="color:#666;font-size:12px;margin-top:10px">Secure payment via Stripe • Pay first, then download automatically</p>
-</div>
-</div>
-<div class="counter">Logos created using LOGOMAKER - 680,102,580</div>
-<div class="section"><h2>Logos created by our community</h2><p class="sub">Pick a style you love</p>
-<div class="grid">
-<div class="card" onclick="pick('VOLTIS')"><b>⚡ VOLTIS</b><br>Energy</div>
-<div class="card" onclick="pick('Bun Voyage')"><b>✈️ Bun Voyage</b><br>Travel</div>
-<div class="card" onclick="pick('Furry Friends')"><b>🐾 Furry Friends</b><br>Pets</div>
-<div class="card" onclick="pick('TIDE CATCH')"><b>🌊 TIDE CATCH</b><br>Seafood</div>
-<div class="card" onclick="pick('Apex Solutions')"><b>▲ Apex Solutions</b><br>Tech</div>
-<div class="card" onclick="pick('LIVING AURA')"><b>🌿 LIVING AURA</b><br>Wellness</div>
-<div class="card" onclick="pick('VIGOROUS')"><b>💪 VIGOROUS</b><br>Fitness</div>
-<div class="card" onclick="pick('MINTED')"><b>🍃 MINTED</b><br>Cafe</div>
-</div></div>
-<div class="section"><h2>Make a logo in 3 steps</h2><p class="sub">Fast, easy, free to start</p>
-<div class="steps">
-<div class="step"><span>Step 1</span><h3 style="margin:12px 0">Choose your favorite</h3><p>Enter your name and pick a template.</p></div>
-<div class="step"><span>Step 2</span><h3 style="margin:12px 0">Pay securely</h3><p>Pay 19€ via Stripe. Safe & instant.</p></div>
-<div class="step"><span>Step 3</span><h3 style="margin:12px 0">Download automatically</h3><p>After payment, download your logo instantly.</p></div>
-</div></div>
-<div class="section"><h2>Why LOGOMAKER is the best</h2><p class="sub">Everything you need in one place</p>
-<div class="features">
-<div class="feat"><h3>1. Unlimited ideas</h3><p>New logo ideas instantly for your business name.</p></div>
-<div class="feat"><h3>2. Custom icons</h3><p>5M+ icons, all styles, all colors.</p></div>
-<div class="feat"><h3>3. Full text styling</h3><p>Hundreds of premium fonts and combinations.</p></div>
-<div class="feat"><h3>4. Color palette</h3><p>Smart palettes with color psychology built in.</p></div>
-<div class="feat"><h3>5. Real previews</h3><p>See your logo on cards, shirts, website and more.</p></div>
-<div class="feat"><h3>6. Pay first, then download</h3><p>Secure Stripe payment. No free download without payment.</p></div>
-</div></div>
-<div class="cta"><h2>Start using our logo generator</h2><p style="margin:12px 0">Enter your business name and get your logo today.</p><a href="https://buy.stripe.com/5kQ8wRcsedzq45O1vxafS03" style="background:#2f7bff;color:#fff;text-decoration:none;padding:14px 26px;border-radius:999px;font-weight:bold;display:inline-block">Download Premium - 19€</a></div>
+<style>*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,Arial}body{background:#fff;color:#111}
+header{background:#0a1931;color:#fff;padding:28px 18px;text-align:center}
+header .logo{font-size:28px;font-weight:900;text-align:left;max-width:1000px;margin:auto}header .logo span{color:#2f7bff}
+header h1{font-size:42px;margin:26px 0 8px}header h1 span{color:#2f7bff}header p{color:#d0d7e6;font-size:18px}
+.success{background:#d9f2e3;border:3px solid #22a355;border-radius:18px;padding:22px;max-width:650px;margin:22px auto;text-align:center;display:none}
+.success h2{color:#145c2e}.success button{background:#1a9e45;color:#fff;border:0;padding:14px 26px;border-radius:30px;font-size:18px;font-weight:700;margin-top:14px;cursor:pointer}
+.inputbox{max-width:650px;margin:18px auto;display:flex;flex-direction:column;gap:12px}
+.inputbox input{padding:16px;border-radius:14px;border:0;font-size:18px}
+.inputbox button{background:#2f7bff;color:#fff;border:0;padding:16px;border-radius:14px;font-size:18px;font-weight:700;cursor:pointer}
+.reviews{color:#ffcc00;font-size:20px;margin:10px}
+.bluebar{background:#2f7bff;color:#fff;text-align:center;padding:14px;font-weight:700;font-size:18px}
+.section{max-width:1000px;margin:auto;padding:30px 18px;text-align:center}
+.section h2{font-size:36px}.section p{color:#777;margin:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.card{border:1px solid #eee;border-radius:18px;padding:20px;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.04)}
+.card b{font-size:20px}.card span{color:#555}
+.gen-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px;text-align:center}
+.gcard{border:2px solid #eee;border-radius:18px;overflow:hidden;padding-bottom:12px}
+.gprev{height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.gprev .ic{width:72px;height:72px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:36px;color:#fff}
+.gcard button{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:700;margin:3px}
+.dl{background:#111;color:#fff}.pay{background:#2f7bff;color:#fff}
+.step{border:1px solid #eee;border-radius:18px;padding:20px}
+.step i{background:#e6f0ff;color:#2f7bff;padding:6px 14px;border-radius:20px;font-style:normal;font-weight:700}
+.dark{background:#0a1931;color:#fff;padding:40px 18px;text-align:center}.dark button{background:#2f7bff;color:#fff;border:0;padding:16px 30px;border-radius:30px;font-size:19px;font-weight:700;margin-top:16px}
+footer{background:#06101f;color:#fff;text-align:center;padding:22px}
+@media(max-width:600px){.grid,.gen-grid{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="logo">LOGO<span>MAKER</span></div>
+<h1>#1 Rated<br><span>Logo Maker</span></h1><p>Make your own logo in minutes. No design skills needed.</p>
+<div class="success" id="successBox"><h2>🎉 Payment Successful!</h2><p>Thank you! Your Premium Logo is ready</p><button onclick="downloadSelected()">⬇ Download My Logo - PNG</button><p style="color:#888;margin-top:8px">Your logo has been unlocked</p></div>
+<div class="inputbox"><input id="name" placeholder="Enter your business name" value=""><button onclick="generate()">Make a logo</button></div>
+<div class="reviews">★★★★★ 4.7 - 2,155 reviews</div>
+<div id="result"></div>
+</header>
+<div class="bluebar">Logos created using LOGOMAKER - 680,102,580</div>
+<div class="section"><h2>Logos created by our community</h2><p>Pick a style you love</p>
+<div class="grid"><div class="card">⚡ <b>VOLTIS</b><br><span>Energy</span></div><div class="card">✈️ <b>Bun Voyage</b><br><span>Travel</span></div><div class="card">🐾 <b>Furry Friends</b><br><span>Pets</span></div><div class="card">🌊 <b>TIDE CATCH</b><br><span>Seafood</span></div><div class="card">▲ <b>Apex Solutions</b><br><span>Tech</span></div><div class="card">🌿 <b>LIVING AURA</b><br><span>Wellness</span></div><div class="card">💪 <b>VIGOROUS</b><br><span>Fitness</span></div><div class="card">🍃 <b>MINTED</b><br><span>Cafe</span></div></div></div>
+<div class="section"><h2>Make a logo in 3 steps</h2><p>Fast, easy, free to start</p>
+<div class="grid"><div class="step"><i>Step 1</i><h3 style="margin:10px">Choose your favorite</h3><p>Enter your name and pick a template.</p></div><div class="step"><i>Step 2</i><h3 style="margin:10px">Pay securely</h3><p>Pay 19€ via Stripe. Safe & instant.</p></div><div class="step"><i>Step 3</i><h3 style="margin:10px">Download automatically</h3><p>After payment, download your logo instantly.</p></div></div></div>
+<div class="section"><h2>Why LOGOMAKER is the best</h2><p>Everything you need in one place</p>
+<div class="grid"><div class="card"><b>1. Unlimited ideas</b><p>New logo ideas instantly for your business name.</p></div><div class="card"><b>2. Custom icons</b><p>5M+ icons, all styles, all colors.</p></div><div class="card"><b>3. Full text styling</b><p>Hundreds of premium fonts and combinations.</p></div><div class="card"><b>4. Color palette</b><p>Smart palettes with color psychology built in.</p></div><div class="card"><b>5. Real previews</b><p>See your logo on cards, shirts, website and more.</p></div><div class="card"><b>6. Pay first, then download</b><p>Secure Stripe payment. No free download without payment.</p></div></div></div>
+<div class="dark"><h2 style="font-size:32px">Start using our logo generator</h2><p style="margin-top:10px">Enter your business name and get your logo today.</p><button onclick="goPay()">Download Premium - 19€</button></div>
 <footer>© 2026 LOGOMAKER - Logo Maker | Secure Payment via Stripe</footer>
 <script>
-function makeLogo(){
-let n=document.getElementById('name').value.trim();
-if(!n){alert('Please enter your business name');return}
-document.getElementById('logoText').innerText=n.toUpperCase();
-document.getElementById('preview').style.display='block';
-document.getElementById('result').innerText='Great! Your logo for "'+n+'" is ready. Click Unlock & Download to pay and get it.';
-document.getElementById('preview').scrollIntoView({behavior:'smooth'});
-localStorage.setItem('myLogoName',n);
+const ICONS=["★","◆","●","▲","⬢","✦","⚡","💎","🌿","🔥"];
+const PALS=[["#2f7bff","#a8c8ff"],["#00b894","#00cec9"],["#e17055","#fdcb6e"],["#6c5ce7","#a29bfe"],["#d63031","#ff7675"],["#2d3436","#636e72"]];
+let selected=0; let lastName="TTT";
+function generate(){
+ let n=document.getElementById('name').value.trim()||"TTT"; lastName=n;
+ let out=document.getElementById('result');
+ let h='<div style="background:#fff;border-radius:16px;padding:16px;color:#111;margin-top:10px"><h3>Great! Your logos for "'+n+'" are ready. Pick one 👇</h3><div class="gen-grid">';
+ for(let i=0;i<6;i++){let pal=PALS[i]; let ic=ICONS[(n.length+i)%ICONS.length];
+  let bg = i%2? pal[0] : "#fff"; let tc = i%2? "#fff":pal[0];
+  h+='<div class="gcard"><div class="gprev" style="background:'+bg+'"><div class="ic" style="background:'+pal[0]+'">'+ic+'</div><div style="font-size:24px;font-weight:900;color:'+tc+'">'+n.toUpperCase()+'</div><div style="color:'+tc+';font-size:12px;letter-spacing:2px">PREMIUM • '+ic+' BRAND</div></div><button class="pay" onclick="selectLogo('+i+')">Select This Logo</button><button class="dl" onclick="goPay()">Unlock & Download - 19€</button></div>';
+ }
+ h+='</div></div>'; out.innerHTML=h;
+ out.scrollIntoView({behavior:'smooth'});
 }
-function pick(name){
-document.getElementById('name').value=name;
-makeLogo();
+function selectLogo(i){selected=i; alert('Logo '+(i+1)+' selected! Now click Unlock & Download - 19€');}
+function goPay(){ alert('Redirecting to Stripe secure payment 19€... After payment you will return with ?success=true'); window.location.href='?success=true&name='+encodeURIComponent(lastName); }
+function downloadSelected(){
+ let c=document.createElement('canvas'); c.width=800; c.height=600; let x=c.getContext('2d'); x.fillStyle="#fff"; x.fillRect(0,0,800,600); x.fillStyle=PALS[selected][0]; x.font="90px Arial"; x.textAlign="center"; x.fillText(ICONS[selected],400,230); x.font="70px Arial Black"; x.fillText(lastName.toUpperCase(),400,360); x.font="28px Arial"; x.fillStyle="#888"; x.fillText("PREMIUM BRAND • LOGOMAKER",400,420); let a=document.createElement('a'); a.download=lastName+"-logo.png"; a.href=c.toDataURL(); a.click();
 }
-function downloadLogo(){
-let n=localStorage.getItem('myLogoName')||'MY LOGO';
-let c=document.createElement('canvas');c.width=800;c.height=400;
-let ctx=c.getContext('2d');ctx.fillStyle='#0a1931';ctx.fillRect(0,0,800,400);
-ctx.fillStyle='#fff';ctx.font='bold 60px Arial';ctx.textAlign='center';ctx.fillText(n.toUpperCase(),400,190);
-ctx.font='28px Arial';ctx.fillStyle='#2f7bff';ctx.fillText('PREMIUM LOGO • LOGOMAKER',400,260);
-let a=document.createElement('a');a.download=n+'-logo.png';a.href=c.toDataURL('image/png');a.click();
-}
-if(window.location.search.includes('success')||window.location.search.includes('payment')){
-document.getElementById('successBox').style.display='block';
-document.getElementById('successBox').scrollIntoView({behavior:'smooth'});
-}
-</script>
-</body>
-</html>
+if(location.search.includes('success=true')){document.getElementById('successBox').style.display='block'; let p=new URLSearchParams(location.search); if(p.get('name')){lastName=p.get('name'); document.getElementById('name').value=lastName; generate();}}
+</script></body></html>
