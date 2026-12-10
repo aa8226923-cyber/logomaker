@@ -306,6 +306,7 @@ function goPay(){
     alert("Le paiement en ligne arrive très bientôt. En attendant, contactez-nous à contact@ahmadhilal-design.fr pour recevoir votre logo.");
     return;
   }
+  try { localStorage.setItem('logomaker_pending', JSON.stringify({name: currentName, style: selectedStyle})); } catch(e) {}
   const url = STRIPE_PAYMENT_LINK + (STRIPE_PAYMENT_LINK.includes('?') ? '&' : '?') +
     'client_reference_id=' + encodeURIComponent(currentName + '|' + selectedStyle);
   window.location.href = url;
@@ -360,7 +361,13 @@ document.getElementById('genForm').addEventListener('submit', e => { e.preventDe
 const params = new URLSearchParams(location.search);
 if (params.get('paid') === '1'){
   paid = true;
-  const ref = params.get('ref') || '';
+  let ref = params.get('ref') || '';
+  if (!ref.includes('|')){
+    try {
+      const saved = JSON.parse(localStorage.getItem('logomaker_pending') || 'null');
+      if (saved && saved.name) ref = saved.name + '|' + saved.style;
+    } catch(e) {}
+  }
   if (ref.includes('|')){
     const [nm, st] = ref.split('|');
     currentName = nm; selectedStyle = parseInt(st, 10) || 0;
