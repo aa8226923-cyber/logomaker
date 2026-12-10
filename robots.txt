@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://logo.ahmadhilal-design.fr/sitemap.xml
