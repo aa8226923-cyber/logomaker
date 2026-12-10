@@ -218,7 +218,7 @@ footer a:hover{text-decoration:underline}
 <section id="studio" aria-labelledby="studio-title" style="padding-top:10px">
 <div class="studio">
 <h2 id="studio-title">Le studio <span>LOGOMAKER</span></h2>
-<p class="lead">L'aperçu est gratuit (avec filigrane). Personnalisez librement : le téléchargement sans filigrane est débloqué après le paiement unique de 19 € TTC.</p>
+<p class="lead" id="studioLead">L'aperçu est gratuit (avec filigrane). Personnalisez librement : le téléchargement sans filigrane est débloqué après le paiement unique de 19 € TTC.</p>
 
 <form class="genbar" id="genForm">
 <div>
@@ -782,7 +782,7 @@ function drawMockup(c, W, H, d, kind, watermark){
     c.fillStyle = '#d8d2c4'; c.fillRect(W*0.06, H*0.10, W*0.88, H*0.52);
     c.fillStyle = p.bg; c.fillRect(W*0.06, H*0.10, W*0.88, H*0.26);
     const logo = renderLogoCanvas(Object.assign({}, d, {bg:'transparent'}), 1000, 750, false);
-    c.drawImage(logo, W*0.24, H*0.085, W*0.52, W*0.39);
+    c.drawImage(logo, W*0.33, H*0.115, W*0.34, W*0.255);
     c.fillStyle = '#3c4656';
     c.fillRect(W*0.12, H*0.40, W*0.20, H*0.22); c.fillRect(W*0.68, H*0.40, W*0.20, H*0.22);
     c.fillStyle = '#2c3442'; c.fillRect(W*0.42, H*0.40, W*0.16, H*0.22);
@@ -1121,6 +1121,7 @@ function init(){
     $('successBox').style.display = 'block';
     const pb = $('payBtn'); if (pb) pb.textContent = '✓ Logo débloqué — merci !';
     const pn = $('payNote'); if (pn) pn.textContent = 'Vos fichiers premium sont débloqués ci-dessus. Vous pouvez continuer à ajuster le design et retélécharger vos fichiers à jour.';
+    const sl = $('studioLead'); if (sl) sl.textContent = 'Votre logo est débloqué : personnalisez librement et retéléchargez vos fichiers à jour, sans filigrane.';
   }
 
   $('genForm').addEventListener('submit', e => { e.preventDefault(); generate(true); });
