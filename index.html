@@ -53,8 +53,8 @@ function generate(){
  <div class="gcard"><div class="gprev" style="background:#1a1a1a"><div style="border:4px solid #c0c0c0;border-radius:16px;padding:16px 20px;background:linear-gradient(145deg,#333,#000)"><div style="font-family:Arial Black;font-size:44px;font-style:italic;background:linear-gradient(#fff,#888,#fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent">${cap}</div><div style="color:#aaa;font-size:12px;letter-spacing:3px">⚔️ VIKING • CHROME ⚔️</div></div></div><b>6. Chrome / Viking</b><div class="btns"><button class="sel" onclick="selectLogo(5)">Select This Logo</button><button class="pay" onclick="goPay()">Unlock - 19€</button><button class="dl" onclick="downloadSelected()">Download PNG</button></div></div>
  `;
 }
-function selectLogo(i){selected=i; alert('Logo Style '+(i+1)+' selected! Now click Unlock & Download');}
-function goPay(){alert('Redirecting to Stripe 19€...'); window.location.href='?success=true&name='+encodeURIComponent(lastName);}
+function selectLogo(i){selected=i;}
+function goPay(){window.location.href='?success=true&name='+encodeURIComponent(lastName);}
 function downloadSelected(){let c=document.createElement('canvas'); c.width=800; c.height=600; let x=c.getContext('2d'); x.fillStyle="#fff"; x.fillRect(0,0,800,600); x.fillStyle="#111"; x.font="90px Georgia"; x.textAlign="center"; x.fillText(lastName,400,320); x.font="30px Arial"; x.fillText("Style "+(selected+1)+" - LOGOMAKER",400,380); let a=document.createElement('a'); a.download=lastName+"-logo.png"; a.href=c.toDataURL(); a.click();}
 if(location.search.includes('success=true')){document.getElementById('successBox').style.display='block'; let p=new URLSearchParams(location.search); if(p.get('name')){lastName=p.get('name'); document.getElementById('name').value=lastName;}}
 generate();
