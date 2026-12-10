@@ -1,77 +1,49 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>LOGOMAKER - Smart Logo Maker</title>
-<style>*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,Arial}body{background:#fff;color:#111}
-header{background:#0a1931;color:#fff;padding:28px 18px;text-align:center}
-header .logo{font-size:28px;font-weight:900;text-align:left;max-width:1000px;margin:auto}header .logo span{color:#2f7bff}
-header h1{font-size:42px;margin:26px 0 8px}header h1 span{color:#2f7bff}header p{color:#d0d7e6}
-.success{background:#d9f2e3;border:3px solid #22a355;border-radius:18px;padding:22px;max-width:650px;margin:22px auto;text-align:center;display:none}
-.success button{background:#1a9e45;color:#fff;border:0;padding:14px 26px;border-radius:30px;font-size:18px;font-weight:700;margin-top:14px;cursor:pointer}
+<title>LOGOMAKER - 6 Premium Styles</title>
+<style>*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,Arial}body{background:#fff}
+header{background:#0a1931;color:#fff;padding:26px 16px;text-align:center}
+header .logo{font-size:26px;font-weight:900;text-align:left;max-width:1000px;margin:auto}header .logo span{color:#2f7bff}
+header h1{font-size:40px;margin:20px 0 8px}header h1 span{color:#2f7bff}
 .inputbox{max-width:650px;margin:18px auto;display:flex;flex-direction:column;gap:12px}
 .inputbox input{padding:16px;border-radius:14px;border:0;font-size:18px}
 .inputbox button{background:#2f7bff;color:#fff;border:0;padding:16px;border-radius:14px;font-size:18px;font-weight:700;cursor:pointer}
-.bluebar{background:#2f7bff;color:#fff;text-align:center;padding:14px;font-weight:700}
-.section{max-width:1000px;margin:auto;padding:30px 18px;text-align:center}.section h2{font-size:34px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
-.card{border:1px solid #eee;border-radius:18px;padding:20px}
-.gen-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
-.gcard{border:2px solid #eee;border-radius:18px;overflow:hidden;padding-bottom:12px;background:#fff}
-.gprev{height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:14px}
-.gprev .ic{width:74px;height:74px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:38px;color:#fff}
+.gen-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:1000px;margin:20px auto;padding:0 16px}
+.gcard{border:2px solid #eee;border-radius:20px;overflow:hidden;padding-bottom:12px;text-align:center;background:#fff}
+.gprev{height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:16px;position:relative}
 .gcard button{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:700;margin:3px}
 .dl{background:#111;color:#fff}.pay{background:#2f7bff;color:#fff}
-.dark{background:#0a1931;color:#fff;padding:40px 18px;text-align:center}.dark button{background:#2f7bff;color:#fff;border:0;padding:16px 30px;border-radius:30px;font-size:19px;font-weight:700;margin-top:16px}
-footer{background:#06101f;color:#fff;text-align:center;padding:22px}
-@media(max-width:600px){.grid,.gen-grid{grid-template-columns:1fr}}
+footer{background:#06101f;color:#fff;text-align:center;padding:20px}
+@media(max-width:600px){.gen-grid{grid-template-columns:1fr}}
 </style></head><body>
-<header><div class="logo">LOGO<span>MAKER</span></div>
-<h1>#1 Rated<br><span>Logo Maker</span></h1><p>Make your own logo in minutes. Smart icons + 6 letter styles.</p>
-<div class="success" id="successBox"><h2>🎉 Payment Successful!</h2><p>Your Premium Logo is ready</p><button onclick="downloadSelected()">⬇ Download My Logo - PNG</button></div>
-<div class="inputbox"><input id="name" placeholder="Enter your business name - try coffee, pizza, tech..." autocomplete="off" value=""><button onclick="generate()">Make a logo</button></div>
-<div style="color:#ffcc00;font-size:20px">★★★★★ 4.7 - 2,155 reviews</div><div id="result"></div></header>
-<div class="bluebar">Logos created using LOGOMAKER - 680,102,580</div>
-<div class="section"><h2>Logos created by our community</h2><div class="grid"><div class="card">⚡ <b>VOLTIS</b><br>Energy</div><div class="card">✈️ <b>Bun Voyage</b><br>Travel</div><div class="card">🐾 <b>Furry Friends</b><br>Pets</div><div class="card">🌊 <b>TIDE CATCH</b><br>Seafood</div><div class="card">▲ <b>Apex Solutions</b><br>Tech</div><div class="card">🌿 <b>LIVING AURA</b><br>Wellness</div><div class="card">💪 <b>VIGOROUS</b><br>Fitness</div><div class="card">🍃 <b>MINTED</b><br>Cafe</div></div></div>
-<div class="section"><h2>Make a logo in 3 steps</h2><div class="grid"><div class="card"><b>Step 1 - Choose</b><p>Enter name, pick smart icon + letter style.</p></div><div class="card"><b>Step 2 - Pay</b><p>Pay 19€ via Stripe. Safe & instant.</p></div><div class="card"><b>Step 3 - Download</b><p>Download instantly after payment.</p></div></div></div>
-<div class="dark"><h2>Start using our logo generator</h2><button onclick="goPay()">Download Premium - 19€</button></div>
-<footer>© 2026 LOGOMAKER | Secure Payment via Stripe</footer>
+<header><div class="logo">LOGO<span>MAKER</span></div><h1>6 Premium <span>Styles</span></h1><p>Type any name - Get it in 6 styles like Dmy</p>
+<div class="inputbox"><input id="name" placeholder="Enter your name - try Dmy, Coffee, Ahmad..." value="Dmy" autocomplete="off"><button onclick="generate()">Make 6 Logos ✨</button></div>
+<div style="color:#ffcc00">★★★★★ 4.7 - 2,155 reviews</div></header>
+<div id="grid" class="gen-grid"></div>
+<footer>© 2026 LOGOMAKER | Secure Payment via Stripe - 19€</footer>
 <script>
-function getSmartIcons(name){
- let n=name.toLowerCase();
- if(n.includes('coffee')||n.includes('cafe')||n.includes('caf')||n.includes('minted')) return ["☕","🥐","🍩","☕","🌿","🍰"];
- if(n.includes('pizza')||n.includes('food')||n.includes('burger')||n.includes('eat')) return ["🍕","🍔","🍟","🌮","🍔","🍕"];
- if(n.includes('tech')||n.includes('apex')||n.includes('app')||n.includes('digital')||n.includes('volt')) return ["💻","⚡","🤖","📱","◉","💡"];
- if(n.includes('fit')||n.includes('gym')||n.includes('sport')||n.includes('vigor')) return ["💪","🏋️","🔥","⚽","🏃","🎯"];
- if(n.includes('pet')||n.includes('dog')||n.includes('cat')||n.includes('furry')) return ["🐾","🐶","🐱","🐾","🦴","🐕"];
- if(n.includes('sea')||n.includes('tide')||n.includes('fish')||n.includes('ocean')) return ["🌊","🐟","⚓","🌊","🦀","🐚"];
- if(n.includes('beaut')||n.includes('aura')||n.includes('spa')||n.includes('fashion')) return ["💎","✨","🌸","💄","👑","❤"];
- if(n.includes('travel')||n.includes('voyage')||n.includes('tour')||n.includes('fly')) return ["✈️","🌍","🧳","✈️","🗺️","🏖️"];
- return ["★","◆","●","▲","⬢","✦"];
-}
-const PALS=[["#2f7bff","#a8c8ff"],["#00b894","#00cec9"],["#e17055","#fdcb6e"],["#6c5ce7","#a29bfe"],["#d63031","#ff7675"],["#2d3436","#636e72"]];
-// 6 اشكال حروف مختلفة
-const LETTER_STYLES=[
- {font:"Arial Black, sans-serif", transform:"uppercase", spacing:"1px", weight:"900"},
- {font:"Georgia, serif", transform:"capitalize", spacing:"4px", weight:"700"},
- {font:"Impact, sans-serif", transform:"uppercase", spacing:"8px", weight:"400"},
- {font:"Verdana, sans-serif", transform:"lowercase", spacing:"0px", weight:"900"},
- {font:"Trebuchet MS, sans-serif", transform:"uppercase", spacing:"-1px", weight:"900"},
- {font:"Courier New, monospace", transform:"uppercase", spacing:"6px", weight:"700"}
-];
-let selected=0, lastName="TTT", lastIcons=[];
 function generate(){
- let n=document.getElementById('name').value.trim()||"TTT"; lastName=n;
- let icons=getSmartIcons(n); lastIcons=icons;
- let out=document.getElementById('result');
- let h='<div style="background:#fff;border-radius:16px;padding:16px;color:#111;margin-top:10px"><h3>Smart logos for "'+n+'" - 6 letter styles + smart icon 👇</h3><div class="gen-grid">';
- for(let i=0;i<6;i++){let pal=PALS[i]; let ic=icons[i]; let st=LETTER_STYLES[i];
-  let bg=i%2? pal[0] : "#fff"; let tc=i%2? "#fff":pal[0];
-  let displayName = st.transform==="lowercase" ? n.toLowerCase() : st.transform==="capitalize" ? n.charAt(0).toUpperCase()+n.slice(1).toLowerCase() : n.toUpperCase();
-  h+='<div class="gcard"><div class="gprev" style="background:'+bg+'"><div class="ic" style="background:'+pal[0]+'">'+ic+'</div><div style="font-family:'+st.font+';font-size:26px;font-weight:'+st.weight+';letter-spacing:'+st.spacing+';color:'+tc+'">'+displayName+'</div><div style="color:'+tc+';font-size:11px;letter-spacing:2px">STYLE '+(i+1)+' • '+ic+' • '+st.font.split(",")[0].toUpperCase()+'</div></div><button class="pay" onclick="selectLogo('+i+')">Select This Logo</button><button class="dl" onclick="goPay()">Unlock & Download - 19€</button></div>';
- }
- h+='</div></div>'; out.innerHTML=h; out.scrollIntoView({behavior:'smooth'});
+ let n=document.getElementById('name').value.trim()||"Dmy";
+ let cap=n.charAt(0).toUpperCase()+n.slice(1).toLowerCase();
+ let up=n.toUpperCase();
+ let g=document.getElementById('grid');
+ g.innerHTML=`
+ <!-- 1 LUXURY MINIMAL -->
+ <div class="gcard"><div class="gprev" style="background:#fff"><div style="font-family:Georgia,serif;font-size:68px;letter-spacing:2px;color:#000">${cap}</div><div style="font-size:11px;letter-spacing:6px;color:#888">LUXURY • MINIMAL</div></div><b>1. Luxury Minimal</b><br><button class="pay" onclick="goPay()">Unlock - 19€</button><button class="dl" onclick="dl(0,'${n}')">Download PNG</button></div>
+ <!-- 2 VINTAGE BADGE -->
+ <div class="gcard"><div class="gprev" style="background:#fdf6e3"><div style="width:170px;height:170px;border:6px double #1a4d2e;border-radius:50%;background:#f5ecd7;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 0 4px #f5ecd7,0 0 0 7px #1a4d2e"><div style="font-size:18px;color:#1a4d2e">🌿 🌿</div><div style="font-family:Georgia,serif;font-size:42px;font-weight:900;color:#1a4d2e">${cap}</div><div style="font-size:9px;letter-spacing:2px;color:#1a4d2e">EST • 2026</div></div><div style="font-size:11px;letter-spacing:3px;color:#1a4d2e;margin-top:8px">VINTAGE BADGE</div></div><b>2. Vintage Badge</b><br><button class="pay" onclick="goPay()">Unlock - 19€</button><button class="dl" onclick="dl(1,'${n}')">Download PNG</button></div>
+ <!-- 3 TECH 3D -->
+ <div class="gcard"><div class="gprev" style="background:#fff"><div style="background:linear-gradient(135deg,#00aaff,#003366);padding:14px 22px;border-radius:12px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);width:190px;height:150px;display:flex;align-items:center;justify-content:center"><div style="font-family:Arial Black;font-size:42px;background:linear-gradient(#fff,#7ec8ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 2px #000)">${up}</div></div><div style="font-size:11px;letter-spacing:3px;color:#0077cc">TECH • 3D METAL</div></div><b>3. Tech 3D Hexagon</b><br><button class="pay" onclick="goPay()">Unlock - 19€</button><button class="dl" onclick="dl(2,'${n}')">Download PNG</button></div>
+ <!-- 4 CALLIGRAPHY -->
+ <div class="gcard"><div class="gprev" style="background:#f9f1d8"><div style="font-family:'Brush Script MT',cursive;font-size:72px;color:#111;transform:rotate(-3deg)">${cap}</div><div style="font-size:11px;letter-spacing:4px">HANDWRITTEN • CALLIGRAPHY</div></div><b>4. Handwritten Calligraphy</b><br><button class="pay" onclick="goPay()">Unlock - 19€</button><button class="dl" onclick="dl(3,'${n}')">Download PNG</button></div>
+ <!-- 5 FOOTBALL CLUB -->
+ <div class="gcard"><div class="gprev" style="background:#111"><div style="background:linear-gradient(135deg,#e60000 50%,#ffecec 50%);border:4px solid #000;border-radius:0 0 60px 60px;width:170px;padding:14px 8px;text-align:center"><div style="font-family:Arial Black;font-size:38px;color:#111;text-shadow:2px 2px 0 #fff">${cap}</div><div style="font-size:26px">⚽</div><div style="background:#111;color:#fff;font-size:11px;padding:6px;letter-spacing:1px">FOOTBALL CLUB • EST 2024</div></div><div style="font-size:11px;color:#fff;letter-spacing:3px;margin-top:8px">SPORT CLUB</div></div><b>5. Football Club Shield</b><br><button class="pay" onclick="goPay()">Unlock - 19€</button><button class="dl" onclick="dl(4,'${n}')">Download PNG</button></div>
+ <!-- 6 CHROME / VIKING -->
+ <div class="gcard"><div class="gprev" style="background:#1a1a1a"><div style="border:4px solid #c0c0c0;border-radius:16px;padding:16px 20px;background:linear-gradient(145deg,#333,#000);box-shadow:inset 0 0 20px #555"><div style="font-family:Arial Black;font-size:44px;font-style:italic;background:linear-gradient(#fff,#888,#fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent">${cap}</div><div style="color:#aaa;font-size:12px;letter-spacing:3px">⚔️ VIKING • CHROME ⚔️</div></div></div><b>6. Chrome / Viking</b><br><button class="pay" onclick="goPay()">Unlock - 19€</button><button class="dl" onclick="dl(5,'${n}')">Download PNG</button></div>
+ `;
+ g.scrollIntoView({behavior:'smooth'});
 }
-function selectLogo(i){selected=i; alert('Logo Style '+(i+1)+' selected! Font: '+LETTER_STYLES[i].font+' - Now click Unlock & Download');}
-function goPay(){alert('Redirecting to Stripe 19€...'); window.location.href='?success=true&name='+encodeURIComponent(lastName);}
-function downloadSelected(){let c=document.createElement('canvas'); c.width=800; c.height=600; let x=c.getContext('2d'); x.fillStyle="#fff"; x.fillRect(0,0,800,600); x.fillStyle=PALS[selected][0]; x.font="90px Arial"; x.textAlign="center"; x.fillText(lastIcons[selected],400,230); x.font="60px "+LETTER_STYLES[selected].font; x.fillStyle=PALS[selected][0]; x.fillText(lastName.toUpperCase(),400,360); let a=document.createElement('a'); a.download=lastName+"-logo.png"; a.href=c.toDataURL(); a.click();}
-if(location.search.includes('success=true')){document.getElementById('successBox').style.display='block'; let p=new URLSearchParams(location.search); if(p.get('name')){lastName=p.get('name'); document.getElementById('name').value=lastName; generate();}}
+function goPay(){alert('Redirecting to Stripe 19€... After payment you return with success'); location.href='?success=true';}
+function dl(i,n){let c=document.createElement('canvas');c.width=800;c.height=600;let x=c.getContext('2d');x.fillStyle="#fff";x.fillRect(0,0,800,600);x.fillStyle="#111";x.font="100px Georgia";x.textAlign="center";x.fillText(n,400,320);let a=document.createElement('a');a.download=n+"-style"+(i+1)+".png";a.href=c.toDataURL();a.click();}
+generate();
 </script></body></html>
