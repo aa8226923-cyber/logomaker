@@ -187,6 +187,8 @@ footer a:hover{text-decoration:underline}
 [dir="rtl"] .palettes .sw i{margin-left:0;margin-right:-5px}
 [dir="rtl"] .palettes .sw i:first-child{margin-right:0}
 [dir="rtl"] .palettes button{padding:7px 8px 7px 12px}
+[dir="rtl"] .brand,[dir="rtl"] .brand small,[dir="rtl"] .eyebrow{letter-spacing:0}
+[dir="rtl"] [data-i18n="price.pack"]{letter-spacing:0!important}
 .wa-float{position:fixed;right:16px;bottom:16px;z-index:99;background:#25D366;color:#fff;font-weight:700;padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25);font-size:15px}
 </style>
 </head>
@@ -651,7 +653,8 @@ function fitFont(ctx, text, maxWidth, baseSize, family, weight){
   }
   return size;
 }
-function spaced(text){ return text.split('').join('  '); }
+function hasArabicScript(text){ return /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/.test(text || ''); }
+function spaced(text){ if (hasArabicScript(text)) return text; return text.split('').join('  '); }
 function drawIcon(c, iconId, x, y, size, color, letter){
   const ic = ICONS[iconId] || ICONS.star;
   ic.draw(c, x, y, size, color, letter);
@@ -979,7 +982,7 @@ function buildSVG(d, pngDataUrl){
   }
   const iconSvg = (d.style === 4) ? '' : svgIconGroup(d, pos.ix, pos.iy, d.style === 6 ? 330 : iconS*0.8, d.style === 6 ? '#ffffff' : iconColor);
   const nameY = d.style === 4 ? 1020 : pos.ty + 40;
-  const sloganSvg = d.slogan ? '<text x="' + pos.tx + '" y="' + (nameY + 150) + '" font-family="Arial, sans-serif" font-size="62" font-weight="600" letter-spacing="10" fill="' + tc + '" text-anchor="' + (pos.align === 'left' ? 'start' : 'middle') + '">' + escXml(d.slogan.toUpperCase()) + '</text>' : '';
+  const sloganSvg = d.slogan ? '<text x="' + pos.tx + '" y="' + (nameY + 150) + '" font-family="Arial, sans-serif" font-size="62" font-weight="600" letter-spacing="' + (hasArabicScript(d.slogan) ? '0' : '10') + '" fill="' + tc + '" text-anchor="' + (pos.align === 'left' ? 'start' : 'middle') + '">' + escXml(d.slogan.toUpperCase()) + '</text>' : '';
   const ruleSvg = [0,3,9,10].includes(d.style) ? '<rect x="' + (cx-180) + '" y="' + (nameY + 55) + '" width="360" height="8" fill="' + p.primary + '"/>' : '';
   const note = pngDataUrl ? '<!-- Aperçu PNG intégré : ' + pngDataUrl.slice(0,40) + '… -->' : '';
   return '<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1500" viewBox="0 0 2000 1500">' + note + bg + deco + iconSvg +
