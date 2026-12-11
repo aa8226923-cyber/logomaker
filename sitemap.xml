@@ -1,7 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://logo.ahmadhilal-design.fr/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://logo.ahmadhilal-design.fr/mentions-legales.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://logo.ahmadhilal-design.fr/cgv.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://logo.ahmadhilal-design.fr/confidentialite.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://logo.ahmadhilal-design.fr/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logo.ahmadhilal-design.fr/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logo.ahmadhilal-design.fr/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logo.ahmadhilal-design.fr/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://logo.ahmadhilal-design.fr/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://logo.ahmadhilal-design.fr/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://logo.ahmadhilal-design.fr/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://logo.ahmadhilal-design.fr/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://logo.ahmadhilal-design.fr/?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://logo.ahmadhilal-design.fr/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://logo.ahmadhilal-design.fr/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logo.ahmadhilal-design.fr/"/>
+    <changefreq>monthly</changefreq><priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://logo.ahmadhilal-design.fr/mentions-legales.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logo.ahmadhilal-design.fr/mentions-legales.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logo.ahmadhilal-design.fr/mentions-legales.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logo.ahmadhilal-design.fr/mentions-legales.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://logo.ahmadhilal-design.fr/mentions-legales.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://logo.ahmadhilal-design.fr/mentions-legales.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://logo.ahmadhilal-design.fr/mentions-legales.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://logo.ahmadhilal-design.fr/mentions-legales.html?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://logo.ahmadhilal-design.fr/mentions-legales.html?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://logo.ahmadhilal-design.fr/mentions-legales.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://logo.ahmadhilal-design.fr/mentions-legales.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logo.ahmadhilal-design.fr/mentions-legales.html"/>
+    <changefreq>yearly</changefreq><priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://logo.ahmadhilal-design.fr/cgv.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logo.ahmadhilal-design.fr/cgv.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logo.ahmadhilal-design.fr/cgv.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logo.ahmadhilal-design.fr/cgv.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://logo.ahmadhilal-design.fr/cgv.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://logo.ahmadhilal-design.fr/cgv.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://logo.ahmadhilal-design.fr/cgv.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://logo.ahmadhilal-design.fr/cgv.html?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://logo.ahmadhilal-design.fr/cgv.html?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://logo.ahmadhilal-design.fr/cgv.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://logo.ahmadhilal-design.fr/cgv.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logo.ahmadhilal-design.fr/cgv.html"/>
+    <changefreq>yearly</changefreq><priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://logo.ahmadhilal-design.fr/confidentialite.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logo.ahmadhilal-design.fr/confidentialite.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logo.ahmadhilal-design.fr/confidentialite.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logo.ahmadhilal-design.fr/confidentialite.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://logo.ahmadhilal-design.fr/confidentialite.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://logo.ahmadhilal-design.fr/confidentialite.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://logo.ahmadhilal-design.fr/confidentialite.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://logo.ahmadhilal-design.fr/confidentialite.html?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://logo.ahmadhilal-design.fr/confidentialite.html?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://logo.ahmadhilal-design.fr/confidentialite.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://logo.ahmadhilal-design.fr/confidentialite.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logo.ahmadhilal-design.fr/confidentialite.html"/>
+    <changefreq>yearly</changefreq><priority>0.3</priority>
+  </url>
 </urlset>

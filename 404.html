@@ -7,8 +7,19 @@
 <style>body{font-family:system-ui,Arial,sans-serif;background:#0a1931;color:#fff;text-align:center;padding:80px 18px}h1{font-size:44px}a{color:#c9a227;font-weight:700}</style>
 </head>
 <body>
-<h1>Page introuvable</h1>
-<p>Cette page n'existe pas ou a été déplacée.</p>
-<p><a href="/">← Créer mon logo sur LOGOMAKER</a></p>
+<h1 id="e404h">Page introuvable</h1>
+<p id="e404p">Cette page n'existe pas ou a été déplacée.</p>
+<p><a id="e404a" href="/">← Créer mon logo sur LOGOMAKER</a></p>
+
+<script>
+var LM_LANGS=["fr", "en", "es", "pt", "de", "it", "ar", "nl", "tr", "ru"], EI18N={"fr": {"e404.title": "Page introuvable", "e404.p": "Cette page n'existe pas ou a été déplacée.", "e404.link": "← Créer mon logo sur LOGOMAKER"}, "en": {"e404.title": "Page not found", "e404.p": "This page does not exist or has been moved.", "e404.link": "← Create my logo on LOGOMAKER"}, "es": {"e404.title": "Página no encontrada", "e404.p": "Esta página no existe o ha sido trasladada.", "e404.link": "← Crear mi logo en LOGOMAKER"}, "pt": {"e404.title": "Página não encontrada", "e404.p": "Esta página não existe ou foi movida.", "e404.link": "← Criar minha logo no LOGOMAKER"}, "de": {"e404.title": "Seite nicht gefunden", "e404.p": "Diese Seite existiert nicht oder wurde verschoben.", "e404.link": "← Mein Logo auf LOGOMAKER erstellen"}, "it": {"e404.title": "Pagina non trovata", "e404.p": "Questa pagina non esiste o è stata spostata.", "e404.link": "← Creare il mio logo su LOGOMAKER"}, "ar": {"e404.title": "الصفحة غير موجودة", "e404.p": "هذه الصفحة غير موجودة أو تم نقلها.", "e404.link": "← أنشئ شعاري على LOGOMAKER"}, "nl": {"e404.title": "Pagina niet gevonden", "e404.p": "Deze pagina bestaat niet of is verplaatst.", "e404.link": "← Maak mijn logo op LOGOMAKER"}, "tr": {"e404.title": "Sayfa bulunamadı", "e404.p": "Bu sayfa mevcut değil veya taşınmış.", "e404.link": "← LOGOMAKER'da logomu oluştur"}, "ru": {"e404.title": "Страница не найдена", "e404.p": "Эта страница не существует или была перемещена.", "e404.link": "← Создать мой логотип на LOGOMAKER"}};
+function lmLang(){try{var q=new URLSearchParams(location.search).get('lang');if(q&&LM_LANGS.includes(q))return q;var s=localStorage.getItem('logomaker_lang');if(s&&LM_LANGS.includes(s))return s;var n=(navigator.languages&&navigator.languages[0])||navigator.language||'fr';var b=String(n).toLowerCase().split('-')[0];if(LM_LANGS.includes(b))return b;}catch(e){}return 'fr';}
+var L=lmLang(), D=EI18N[L]||EI18N.fr;
+document.documentElement.lang=L; document.documentElement.dir=(L==='ar')?'rtl':'ltr';
+document.title=D['e404.title']+' — LOGOMAKER';
+document.getElementById('e404h').textContent=D['e404.title'];
+document.getElementById('e404p').textContent=D['e404.p'];
+var a=document.getElementById('e404a'); a.textContent=D['e404.link']; a.href='/?lang='+L;
+</script>
 </body>
 </html>
