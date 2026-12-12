@@ -257,7 +257,68 @@ footer a:hover{text-decoration:underline}
     "price": "19.00",
     "priceCurrency": "EUR",
     "availability": "https://schema.org/InStock",
-    "url": "https://logo.ahmadhilal-design.fr/"
+    "url": "https://logo.ahmadhilal-design.fr/",
+    "shippingDetails": {
+     "@type": "OfferShippingDetails",
+     "shippingRate": {
+      "@type": "MonetaryAmount",
+      "value": "0",
+      "currency": "EUR"
+     },
+     "shippingDestination": {
+      "@type": "DefinedRegion",
+      "addressCountry": [
+       "FR",
+       "BE",
+       "CH",
+       "LU",
+       "DE",
+       "ES",
+       "IT",
+       "PT",
+       "NL",
+       "GB",
+       "IE",
+       "US",
+       "CA",
+       "AU",
+       "NZ",
+       "BR",
+       "AE",
+       "SA",
+       "QA",
+       "KW",
+       "EG",
+       "MA",
+       "DZ",
+       "TN",
+       "LB",
+       "JO",
+       "IQ"
+      ]
+     },
+     "deliveryTime": {
+      "@type": "ShippingDeliveryTime",
+      "handlingTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 0,
+       "maxValue": 0,
+       "unitCode": "DAY"
+      },
+      "transitTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 0,
+       "maxValue": 0,
+       "unitCode": "DAY"
+      }
+     }
+    },
+    "hasMerchantReturnPolicy": {
+     "@type": "MerchantReturnPolicy",
+     "applicableCountry": "FR",
+     "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+     "merchantReturnLink": "https://logo.ahmadhilal-design.fr/cgv.html"
+    }
    }
   },
   {
@@ -273,8 +334,70 @@ footer a:hover{text-decoration:underline}
     "price": "19.00",
     "priceCurrency": "EUR",
     "availability": "https://schema.org/InStock",
-    "url": "https://logo.ahmadhilal-design.fr/"
-   }
+    "url": "https://logo.ahmadhilal-design.fr/",
+    "shippingDetails": {
+     "@type": "OfferShippingDetails",
+     "shippingRate": {
+      "@type": "MonetaryAmount",
+      "value": "0",
+      "currency": "EUR"
+     },
+     "shippingDestination": {
+      "@type": "DefinedRegion",
+      "addressCountry": [
+       "FR",
+       "BE",
+       "CH",
+       "LU",
+       "DE",
+       "ES",
+       "IT",
+       "PT",
+       "NL",
+       "GB",
+       "IE",
+       "US",
+       "CA",
+       "AU",
+       "NZ",
+       "BR",
+       "AE",
+       "SA",
+       "QA",
+       "KW",
+       "EG",
+       "MA",
+       "DZ",
+       "TN",
+       "LB",
+       "JO",
+       "IQ"
+      ]
+     },
+     "deliveryTime": {
+      "@type": "ShippingDeliveryTime",
+      "handlingTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 0,
+       "maxValue": 0,
+       "unitCode": "DAY"
+      },
+      "transitTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 0,
+       "maxValue": 0,
+       "unitCode": "DAY"
+      }
+     }
+    },
+    "hasMerchantReturnPolicy": {
+     "@type": "MerchantReturnPolicy",
+     "applicableCountry": "FR",
+     "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+     "merchantReturnLink": "https://logo.ahmadhilal-design.fr/cgv.html"
+    }
+   },
+   "image": "https://www.ahmadhilal-design.fr/assets/logo.png"
   },
   {
    "@type": "FAQPage",
@@ -632,8 +755,8 @@ function updateSeoMeta(){
     for (var i=1;i<=6;i++){ var q=t('faq'+i+'.q'), a=t('faq'+i+'.a'); if(q && a && q.indexOf('faq')!==0) faq.push({"@type":"Question","name":seoStrip(q),"acceptedAnswer":{"@type":"Answer","text":seoStrip(a)}}); }
     var ld = {"@context":"https://schema.org","@graph":[
       {"@type":"WebSite","name":"LOGOMAKER","url":base,"inLanguage":L,"publisher":{"@type":"Organization","name":"Ahmad Hilal Design","url":"https://www.ahmadhilal-design.fr/"}},
-      {"@type":"WebApplication","name":"LOGOMAKER","url":locUrl,"applicationCategory":"DesignApplication","operatingSystem":"Web","inLanguage":L,"description":t('meta.desc'),"offers":{"@type":"Offer","price":"19.00","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":locUrl}},
-      {"@type":"Product","name":"LOGOMAKER","description":t('meta.desc'),"brand":{"@type":"Brand","name":"Ahmad Hilal Design"},"offers":{"@type":"Offer","price":"19.00","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":locUrl}},
+      {"@type":"WebApplication","name":"LOGOMAKER","url":locUrl,"applicationCategory":"DesignApplication","operatingSystem":"Web","inLanguage":L,"description":t('meta.desc'),"offers":{"@type":"Offer","price":"19.00","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":locUrl,"shippingDetails":{"@type":"OfferShippingDetails","shippingRate":{"@type":"MonetaryAmount","value":"0","currency":"EUR"},"shippingDestination":{"@type":"DefinedRegion","addressCountry":["FR","BE","CH","LU","DE","ES","IT","PT","NL","GB","IE","US","CA","AU","NZ","BR","AE","SA","QA","KW","EG","MA","DZ","TN","LB","JO","IQ"]},"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"}}},"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":"FR","returnPolicyCategory":"https://schema.org/MerchantReturnNotPermitted","merchantReturnLink":"https://logo.ahmadhilal-design.fr/cgv.html"}}},
+      {"@type":"Product","name":"LOGOMAKER","description":t('meta.desc'),"image":"https://www.ahmadhilal-design.fr/assets/logo.png","brand":{"@type":"Brand","name":"Ahmad Hilal Design"},"offers":{"@type":"Offer","price":"19.00","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":locUrl,"shippingDetails":{"@type":"OfferShippingDetails","shippingRate":{"@type":"MonetaryAmount","value":"0","currency":"EUR"},"shippingDestination":{"@type":"DefinedRegion","addressCountry":["FR","BE","CH","LU","DE","ES","IT","PT","NL","GB","IE","US","CA","AU","NZ","BR","AE","SA","QA","KW","EG","MA","DZ","TN","LB","JO","IQ"]},"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"}}},"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":"FR","returnPolicyCategory":"https://schema.org/MerchantReturnNotPermitted","merchantReturnLink":"https://logo.ahmadhilal-design.fr/cgv.html"}}},
       {"@type":"FAQPage","inLanguage":L,"mainEntity":faq}
     ]};
     var el = document.getElementById('seo-jsonld'); if(el) el.textContent = JSON.stringify(ld);
