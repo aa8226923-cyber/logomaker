@@ -1,6 +1,42 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+<!-- Google Analytics 4 avec consentement préalable -->
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});
+try{if(localStorage.getItem('ahd_analytics_consent')==='granted')gtag('consent','update',{analytics_storage:'granted'});}catch(e){}
+gtag('js',new Date());
+gtag('config','G-H4Z69EJW24',{anonymize_ip:true,allow_google_signals:false,allow_ad_personalization_signals:false});
+(function(){
+var T={
+fr:['Nous utilisons Google Analytics pour mesurer l’audience. Aucun cookie d’analyse n’est déposé sans votre accord.','Accepter','Refuser','Confidentialité'],
+en:['We use Google Analytics to measure visits. No analytics cookie is set without your consent.','Accept','Refuse','Privacy'],
+es:['Usamos Google Analytics para medir las visitas. No se instala ninguna cookie de análisis sin su consentimiento.','Aceptar','Rechazar','Privacidad'],
+pt:['Usamos o Google Analytics para medir as visitas. Nenhum cookie de análise é instalado sem o seu consentimento.','Aceitar','Recusar','Privacidade'],
+de:['Wir nutzen Google Analytics zur Besuchsmessung. Ohne Ihre Einwilligung wird kein Analyse-Cookie gesetzt.','Akzeptieren','Ablehnen','Datenschutz'],
+it:['Usiamo Google Analytics per misurare le visite. Nessun cookie di analisi viene installato senza il suo consenso.','Accetta','Rifiuta','Privacy'],
+ar:['نستخدم Google Analytics لقياس عدد الزوار. لا يتم وضع أي ملف تعريف للتحليل دون موافقتك.','موافق','رفض','الخصوصية'],
+nl:['Wij gebruiken Google Analytics om bezoeken te meten. Zonder uw toestemming wordt geen analysecookie geplaatst.','Accepteren','Weigeren','Privacy'],
+tr:['Ziyaretleri ölçmek için Google Analytics kullanıyoruz. Onayınız olmadan analiz çerezi yerleştirilmez.','Kabul et','Reddet','Gizlilik'],
+ru:['Мы используем Google Analytics для измерения посещаемости. Без вашего согласия аналитические файлы cookie не устанавливаются.','Принять','Отклонить','Конфиденциальность']};
+function show(){
+try{if(localStorage.getItem('ahd_analytics_consent'))return;}catch(e){}
+var lang='fr';
+try{var s=localStorage.getItem('logomaker_lang')||localStorage.getItem('avenir_cv_lang')||localStorage.getItem('ahd_lang')||'';if(T[s])lang=s;else{var n=(navigator.language||'fr').slice(0,2).toLowerCase();if(T[n])lang=n;}}catch(e){}
+var t=T[lang],b=document.createElement('div');
+b.setAttribute('role','dialog');b.setAttribute('aria-label',t[3]);
+if(lang==='ar')b.dir='rtl';
+b.style.cssText='position:fixed;left:16px;right:16px;bottom:16px;z-index:99999;max-width:720px;margin:auto;background:#0a1931;color:#fff;border:1px solid #c9a227;border-radius:14px;padding:16px 18px;box-shadow:0 12px 40px rgba(0,0,0,.35);font:15px/1.5 system-ui,sans-serif';
+b.innerHTML='<p style="margin:0 0 12px">'+t[0]+' <a href="confidentialite.html" style="color:#e8c766">'+t[3]+'</a></p><div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" data-a="granted" style="flex:1;min-width:130px;padding:11px;border:0;border-radius:9px;background:#c9a227;color:#0a1931;font-weight:700;cursor:pointer">'+t[1]+'</button><button type="button" data-a="denied" style="flex:1;min-width:130px;padding:11px;border:1px solid #fff;border-radius:9px;background:transparent;color:#fff;font-weight:700;cursor:pointer">'+t[2]+'</button></div>';
+b.addEventListener('click',function(e){var v=e.target&&e.target.getAttribute&&e.target.getAttribute('data-a');if(!v)return;try{localStorage.setItem('ahd_analytics_consent',v);}catch(err){}gtag('consent','update',{analytics_storage:v});b.remove();});
+document.body.appendChild(b);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+})();
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H4Z69EJW24"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Conditions générales de vente — LOGOMAKER</title>
