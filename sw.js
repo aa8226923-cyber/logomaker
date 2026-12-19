@@ -1,6 +1,6 @@
 // LOGOMAKER by Ahmad Hilal Design - PWA service worker (offline app shell)
-const CACHE = "ahd-logomaker-pwa-v2";
-const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
+const CACHE = "ahd-logomaker-pwa-v3";
+const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./logo.webp"];
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE)
@@ -31,7 +31,7 @@ self.addEventListener("fetch", (event) => {
     );
     return;
   }
-  const isShell = /\/(manifest\.webmanifest|icon-192\.png|icon-512\.png|index\.html)$/.test(url.pathname);
+  const isShell = /\/(manifest\.webmanifest|icon-192\.png|icon-512\.png|index\.html|logo\.webp)$/.test(url.pathname);
   if (isShell) {
     event.respondWith(
       caches.match(req).then((cached) => {
