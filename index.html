@@ -528,7 +528,16 @@ body.rail-collapsed .siterail a{justify-content:center;padding:6px 2px}
 @media(max-width:1240px){.siterail{width:60px;padding:12px 8px}.siterail h3,.siterail .rlab{display:none}.siterail a{justify-content:center;padding:6px 2px}}
 @media(max-width:700px){body{padding-left:62px;transition:padding-left .25s ease}body.rail-collapsed{padding-left:16px}.siterail{left:6px;width:50px;padding:10px 5px;border-radius:16px}.siterail .ric{width:32px;height:32px;font-size:11px}.siterail a{padding:5px 1px}body.rail-collapsed .siterail{width:50px;padding:10px 5px;transform:translateY(-50%) translateX(-82%)}}
 </style>
-</head>
+<style id="ahdHeroCss">
+.hero{position:relative;overflow:hidden}
+.hero>video.ahdHeroVid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hero>.ahdHovl{position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,rgba(10,25,49,.74),rgba(13,33,72,.58) 55%,rgba(10,25,49,.82))}
+.hero .heroin,.hero>.wrap{position:relative;z-index:1}
+.hero .ahdHcredit{position:absolute;bottom:6px;inset-inline-start:10px;z-index:2;font-size:10px;color:#ffe9b8cc;margin:0;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+#ahdHeroBtn{position:absolute;bottom:14px;inset-inline-end:14px;z-index:3;width:44px;height:44px;border-radius:50%;border:2px solid #c9a227;background:rgba(10,25,49,.78);color:#ffe9b8;font-size:15px;cursor:pointer;line-height:1}
+#ahdHeroBtn:focus-visible{outline:3px solid #ffe9b8;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.hero>video.ahdHeroVid{display:none}.hero{background-image:url(poster.jpg);background-size:cover;background-position:center}}
+</style></head>
 <body>
 <!-- Ahmad Hilal Design — golden network side rail -->
 <nav class="siterail" id="siteRail" aria-label="Ahmad Hilal Design network">
@@ -562,7 +571,7 @@ body.rail-collapsed .siterail a{justify-content:center;padding:6px 2px}
 </div>
 </nav>
 
-<header class="hero" id="top">
+<header class="hero" id="top"><video class="ahdHeroVid" id="ahdHeroVid" autoplay muted loop playsinline preload="metadata" poster="poster.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video><div class="ahdHovl" aria-hidden="true"></div><button id="ahdHeroBtn" type="button" aria-label="Mettre la vidéo en pause" title="Mettre la vidéo en pause">❚❚</button><p class="ahdHcredit">Video: Coverr</p>
 <div class="shapes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <div class="heroin">
 <div>
@@ -2312,5 +2321,5 @@ if(window.MutationObserver){new MutationObserver(function(){setTimeout(upd,30);}
 upd();setTimeout(upd,400);
 })();
 </script>
-</body>
+<script id="ahdHeroJs">(function(){var v=document.getElementById('ahdHeroVid'),b=document.getElementById('ahdHeroBtn');if(!v||!b)return;var L={fr:['Mettre la vidéo en pause','Lire la vidéo'],en:['Pause video','Play video'],es:['Pausar el vídeo','Reproducir el vídeo'],pt:['Pausar o vídeo','Reproduzir o vídeo'],de:['Video pausieren','Video abspielen'],it:['Metti in pausa il video','Riproduci il video'],ar:['إيقاف الفيديو','تشغيل الفيديو'],nl:['Video pauzeren','Video afspelen'],tr:['Videoyu duraklat','Videoyu oynat'],ru:['Поставить видео на паузу','Воспроизвести видео']};function lang(){var s=document.getElementById('langSel');var l=(s&&s.value)||document.documentElement.lang||'fr';return L[l]?l:'fr';}function upd(){var l=L[lang()];var p=v.paused;b.textContent=p?'▶':'❚❚';b.title=p?l[1]:l[0];b.setAttribute('aria-label',p?l[1]:l[0]);}b.addEventListener('click',function(){if(v.paused){v.play();}else{v.pause();}setTimeout(upd,60);});v.addEventListener('play',upd);v.addEventListener('pause',upd);var sel=document.getElementById('langSel');if(sel)sel.addEventListener('change',function(){setTimeout(upd,60);});if(window.MutationObserver)new MutationObserver(upd).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}upd();})();</script></body>
 </html>
