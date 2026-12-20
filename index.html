@@ -537,6 +537,26 @@ body.rail-collapsed .siterail a{justify-content:center;padding:6px 2px}
 #ahdHeroBtn{position:absolute;bottom:14px;inset-inline-end:14px;z-index:3;width:44px;height:44px;border-radius:50%;border:2px solid #c9a227;background:rgba(10,25,49,.78);color:#ffe9b8;font-size:15px;cursor:pointer;line-height:1}
 #ahdHeroBtn:focus-visible{outline:3px solid #ffe9b8;outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.hero>video.ahdHeroVid{display:none}.hero{background-image:url(poster.jpg);background-size:cover;background-position:center}}
+</style><style id="ahd-rail-mobile-style">
+/* Ahmad Hilal Design — mobile side rail: collapsed by default, navy/gold identity */
+.rail-mobile-toggle{display:none}
+@media(max-width:768px){
+body,body.rail-collapsed{padding-left:0!important}
+.siterail{left:10px;width:min(78vw,190px);max-height:92dvh;padding:14px 10px;background:linear-gradient(180deg,rgba(18,41,77,.98),rgba(10,25,49,.98));border:1.5px solid #c9a227;border-radius:18px;box-shadow:0 18px 42px rgba(10,25,49,.45);z-index:96;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-50%) translateX(calc(-100% - 24px));transition:transform .28s ease,opacity .28s ease,visibility .28s}
+body.rail-mobile-open .siterail{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(-50%) translateX(0)}
+.siterail h3{display:block;color:#e8c85a}
+.siterail .rlab{display:inline}
+.siterail a{justify-content:flex-start;color:#fdf6e3}
+.siterail a:hover{background:rgba(201,162,39,.18);color:#fff}
+.siterail a.on{background:rgba(201,162,39,.30);color:#fff;box-shadow:inset 0 0 0 1px #c9a227}
+.siterail .ric{background:linear-gradient(180deg,#e8c85a,#c9a227);color:#0a1931}
+.siterail a.on .ric{background:#0a1931;color:#e8c85a;box-shadow:inset 0 0 0 1.5px #e8c85a}
+.siterail .rail-toggle{top:8px;inset-inline-end:8px;width:32px;height:32px;border:1.5px solid #c9a227;background:#0a1931;color:#e8c85a;font-size:15px}
+.rail-mobile-toggle{display:grid;place-items:center;position:fixed;left:8px;top:50%;transform:translateY(-50%);width:44px;height:44px;padding:0;border-radius:50%;border:1.5px solid #c9a227;background:linear-gradient(180deg,#12294d,#0a1931);color:#e8c85a;font-size:30px;font-weight:900;line-height:1;cursor:pointer;z-index:95;box-shadow:0 10px 26px rgba(10,25,49,.42);transition:opacity .2s ease,visibility .2s}
+.rail-mobile-toggle span{transform:translateY(-2px)}
+body.rail-mobile-open .rail-mobile-toggle{opacity:0;visibility:hidden;pointer-events:none}
+.rail-mobile-toggle:focus-visible,.siterail .rail-toggle:focus-visible{outline:3px solid #e8c85a;outline-offset:2px}
+}
 </style></head>
 <body>
 <!-- Ahmad Hilal Design — golden network side rail -->
@@ -2321,5 +2341,44 @@ if(window.MutationObserver){new MutationObserver(function(){setTimeout(upd,30);}
 upd();setTimeout(upd,400);
 })();
 </script>
-<script id="ahdHeroJs">(function(){var v=document.getElementById('ahdHeroVid'),b=document.getElementById('ahdHeroBtn');if(!v||!b)return;var L={fr:['Mettre la vidéo en pause','Lire la vidéo'],en:['Pause video','Play video'],es:['Pausar el vídeo','Reproducir el vídeo'],pt:['Pausar o vídeo','Reproduzir o vídeo'],de:['Video pausieren','Video abspielen'],it:['Metti in pausa il video','Riproduci il video'],ar:['إيقاف الفيديو','تشغيل الفيديو'],nl:['Video pauzeren','Video afspelen'],tr:['Videoyu duraklat','Videoyu oynat'],ru:['Поставить видео на паузу','Воспроизвести видео']};function lang(){var s=document.getElementById('langSel');var l=(s&&s.value)||document.documentElement.lang||'fr';return L[l]?l:'fr';}function upd(){var l=L[lang()];var p=v.paused;b.textContent=p?'▶':'❚❚';b.title=p?l[1]:l[0];b.setAttribute('aria-label',p?l[1]:l[0]);}b.addEventListener('click',function(){if(v.paused){v.play();}else{v.pause();}setTimeout(upd,60);});v.addEventListener('play',upd);v.addEventListener('pause',upd);var sel=document.getElementById('langSel');if(sel)sel.addEventListener('change',function(){setTimeout(upd,60);});if(window.MutationObserver)new MutationObserver(upd).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}upd();})();</script></body>
+<script id="ahdHeroJs">(function(){var v=document.getElementById('ahdHeroVid'),b=document.getElementById('ahdHeroBtn');if(!v||!b)return;var L={fr:['Mettre la vidéo en pause','Lire la vidéo'],en:['Pause video','Play video'],es:['Pausar el vídeo','Reproducir el vídeo'],pt:['Pausar o vídeo','Reproduzir o vídeo'],de:['Video pausieren','Video abspielen'],it:['Metti in pausa il video','Riproduci il video'],ar:['إيقاف الفيديو','تشغيل الفيديو'],nl:['Video pauzeren','Video afspelen'],tr:['Videoyu duraklat','Videoyu oynat'],ru:['Поставить видео на паузу','Воспроизвести видео']};function lang(){var s=document.getElementById('langSel');var l=(s&&s.value)||document.documentElement.lang||'fr';return L[l]?l:'fr';}function upd(){var l=L[lang()];var p=v.paused;b.textContent=p?'▶':'❚❚';b.title=p?l[1]:l[0];b.setAttribute('aria-label',p?l[1]:l[0]);}b.addEventListener('click',function(){if(v.paused){v.play();}else{v.pause();}setTimeout(upd,60);});v.addEventListener('play',upd);v.addEventListener('pause',upd);var sel=document.getElementById('langSel');if(sel)sel.addEventListener('change',function(){setTimeout(upd,60);});if(window.MutationObserver)new MutationObserver(upd).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}upd();})();</script><script id="ahd-rail-mobile-script">
+/* Ahmad Hilal Design — mobile side rail toggle (desktop behaviour unchanged) */
+(function(){
+  var rail=document.getElementById('siteRail');
+  if(!rail||document.querySelector('.rail-mobile-toggle'))return;
+  var mq=window.matchMedia('(max-width:768px)');
+  var btn=document.createElement('button');
+  btn.type='button';
+  btn.className='rail-mobile-toggle';
+  btn.setAttribute('aria-label','Ouvrir le réseau Ahmad Hilal Design');
+  btn.setAttribute('aria-expanded','false');
+  btn.setAttribute('aria-controls','siteRail');
+  btn.innerHTML='<span aria-hidden="true">\u203a</span>';
+  document.body.appendChild(btn);
+  function setOpen(open){
+    document.body.classList.toggle('rail-mobile-open',!!open);
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    rail.setAttribute('aria-hidden',(mq.matches&&!open)?'true':'false');
+  }
+  btn.addEventListener('click',function(){setOpen(true);});
+  var close=rail.querySelector('.rail-toggle');
+  if(close){
+    close.removeAttribute('onclick');
+    close.addEventListener('click',function(){
+      if(mq.matches){setOpen(false);btn.focus();}
+      else{document.body.classList.toggle('rail-collapsed');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    if(mq.matches&&document.body.classList.contains('rail-mobile-open')&&!rail.contains(e.target)&&e.target!==btn&&!btn.contains(e.target)){setOpen(false);}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&document.body.classList.contains('rail-mobile-open')){setOpen(false);btn.focus();}
+  });
+  function onMqChange(){setOpen(false);}
+  if(mq.addEventListener){mq.addEventListener('change',onMqChange);}
+  else if(mq.addListener){mq.addListener(onMqChange);}
+  setOpen(false);
+})();
+</script></body>
 </html>
